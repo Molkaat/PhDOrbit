@@ -3,16 +3,144 @@
   "last_successful_check": "2026-12-19",
   "max_check_age_days": 14,
   "counts": {
-    "total": 34,
+    "total": 85,
     "by_type": {
-      "phd": 12,
+      "phd": 48,
       "masters_scholarship": 0,
-      "postdoc": 22,
+      "postdoc": 37,
       "research_position": 0
     },
     "countries": 2
   },
   "opportunities": [
+    {
+      "id": "academictransfer-365413",
+      "title": "Postdoc in Robotic instruments for minimally invasive surgery",
+      "institution": "University of Twente (UT)",
+      "country_code": "NL",
+      "country": "Netherlands",
+      "region": "Europe",
+      "type": "postdoc",
+      "research_areas": [
+        "Robotics"
+      ],
+      "application_deadline": "2026-12-20",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "paid_position",
+        "salary_min": 4422.0,
+        "salary_max": 5760.0,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "unknown",
+        "duration_months": null,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [],
+      "official_source_url": "https://www.academictransfer.com/en/jobs/365413/postdoc-in-robotic-instruments-for-minimally-invasive-surgery/",
+      "application_url": "https://www.academictransfer.com/en/jobs/365413/postdoc-in-robotic-instruments-for-minimally-invasive-surgery/apply/",
+      "source_name": "academictransfer",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "academictransfer-365573",
+      "title": "PhD position RSO TraFFIC - AI and Space Domain Astronomy",
+      "institution": "University of Groningen",
+      "country_code": "NL",
+      "country": "Netherlands",
+      "region": "Europe",
+      "type": "phd",
+      "research_areas": [
+        "Artificial Intelligence"
+      ],
+      "application_deadline": "2026-12-20",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "fully_funded",
+        "salary_min": 3204.0,
+        "salary_max": 4051.0,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "unknown",
+        "duration_months": null,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [],
+      "official_source_url": "https://www.academictransfer.com/en/jobs/365573/phd-position-rso-traffic-ai-and-space-domain-astronomy/",
+      "application_url": "https://www.academictransfer.com/en/jobs/365573/phd-position-rso-traffic-ai-and-space-domain-astronomy/apply/",
+      "source_name": "academictransfer",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "academictransfer-365999",
+      "title": "Postdoc 'AI for Thoracic Imaging and Precision Medicine in Radiology'",
+      "institution": "Radboud University Medical Center (Radboudumc)",
+      "country_code": "NL",
+      "country": "Netherlands",
+      "region": "Europe",
+      "type": "postdoc",
+      "research_areas": [
+        "Artificial Intelligence"
+      ],
+      "application_deadline": "2026-12-24",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "paid_position",
+        "salary_min": 3724.0,
+        "salary_max": 5867.0,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "unknown",
+        "duration_months": null,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [],
+      "official_source_url": "https://www.academictransfer.com/en/jobs/365999/postdoc-ai-for-thoracic-imaging-and-precision-medicine-in-radiology/",
+      "application_url": "https://www.academictransfer.com/en/jobs/365999/postdoc-ai-for-thoracic-imaging-and-precision-medicine-in-radiology/apply/",
+      "source_name": "academictransfer",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "academictransfer-366099",
+      "title": "Postdoctoral Researcher AI & Cancer Imaging",
+      "institution": "Maastro",
+      "country_code": "NL",
+      "country": "Netherlands",
+      "region": "Europe",
+      "type": "postdoc",
+      "research_areas": [
+        "Artificial Intelligence"
+      ],
+      "application_deadline": "2026-12-27",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "paid_position",
+        "salary_min": 4824.0,
+        "salary_max": 7269.0,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "unknown",
+        "duration_months": null,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [],
+      "official_source_url": "https://www.academictransfer.com/en/jobs/366099/postdoctoral-researcher-ai-cancer-imaging/",
+      "application_url": "https://www.academictransfer.com/en/jobs/366099/postdoctoral-researcher-ai-cancer-imaging/apply/",
+      "source_name": "academictransfer",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
     {
       "id": "inria-2026-10708",
       "title": "Post-Doctorant F/H Cryptanalyse quantique des schémas post-quantiques à base de réseaux euclidiens et codes correcteurs",
@@ -56,7 +184,8 @@
       "region": "Europe",
       "type": "phd",
       "research_areas": [
-        "Artificial Intelligence"
+        "Artificial Intelligence",
+        "Optimization and Modelling"
       ],
       "application_deadline": "2026-12-30",
       "deadline_type": "fixed",
@@ -117,6 +246,199 @@
       "verification_status": "automatically_validated"
     },
     {
+      "id": "academictransfer-365224",
+      "title": "Postdoctoral Researcher in AI for Understanding Visual Narratives",
+      "institution": "Tilburg University",
+      "country_code": "NL",
+      "country": "Netherlands",
+      "region": "Europe",
+      "type": "postdoc",
+      "research_areas": [
+        "Artificial Intelligence"
+      ],
+      "application_deadline": "2026-12-31",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "paid_position",
+        "salary_min": 3546.0,
+        "salary_max": 4728.0,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "unknown",
+        "duration_months": null,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [],
+      "official_source_url": "https://www.academictransfer.com/en/jobs/365224/postdoctoral-researcher-in-ai-for-understanding-visual-narratives/",
+      "application_url": "https://www.academictransfer.com/en/jobs/365224/postdoctoral-researcher-in-ai-for-understanding-visual-narratives/apply/",
+      "source_name": "academictransfer",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "academictransfer-365679",
+      "title": "PhD position: Ultra-high-current power supplies for AI processors in satellites",
+      "institution": "University of Twente (UT)",
+      "country_code": "NL",
+      "country": "Netherlands",
+      "region": "Europe",
+      "type": "phd",
+      "research_areas": [
+        "Artificial Intelligence"
+      ],
+      "application_deadline": "2026-12-31",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "fully_funded",
+        "salary_min": 3204.0,
+        "salary_max": 4051.0,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "unknown",
+        "duration_months": null,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [],
+      "official_source_url": "https://www.academictransfer.com/en/jobs/365679/phd-position-ultra-high-current-power-supplies-for-ai-processors-in-satellites/",
+      "application_url": "https://www.academictransfer.com/en/jobs/365679/phd-position-ultra-high-current-power-supplies-for-ai-processors-in-satellites/apply/",
+      "source_name": "academictransfer",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "academictransfer-365680",
+      "title": "PhD position: Smart latching current limiters with AI-based anomaly detection for spacecraft",
+      "institution": "University of Twente (UT)",
+      "country_code": "NL",
+      "country": "Netherlands",
+      "region": "Europe",
+      "type": "phd",
+      "research_areas": [
+        "Artificial Intelligence"
+      ],
+      "application_deadline": "2026-12-31",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "fully_funded",
+        "salary_min": 3204.0,
+        "salary_max": 4051.0,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "unknown",
+        "duration_months": null,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [],
+      "official_source_url": "https://www.academictransfer.com/en/jobs/365680/phd-position-smart-latching-current-limiters-with-ai-based-anomaly-detection-for-spacecraft/",
+      "application_url": "https://www.academictransfer.com/en/jobs/365680/phd-position-smart-latching-current-limiters-with-ai-based-anomaly-detection-for-spacecraft/apply/",
+      "source_name": "academictransfer",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "academictransfer-365796",
+      "title": "PhD Positions Wireless Comms, Computer Networks, Satellite Systems and Cybersecurity",
+      "institution": "Delft University of Technology (TU Delft)",
+      "country_code": "NL",
+      "country": "Netherlands",
+      "region": "Europe",
+      "type": "phd",
+      "research_areas": [
+        "Cybersecurity",
+        "Telecommunications"
+      ],
+      "application_deadline": "2026-12-31",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "fully_funded",
+        "salary_min": 3204.0,
+        "salary_max": 4051.0,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "unknown",
+        "duration_months": null,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "eligible",
+      "eligibility_restrictions": [],
+      "official_source_url": "https://www.academictransfer.com/en/jobs/365796/phd-positions-wireless-comms-computer-networks-satellite-systems-and-cybersecurity/",
+      "application_url": "https://www.academictransfer.com/en/jobs/365796/phd-positions-wireless-comms-computer-networks-satellite-systems-and-cybersecurity/apply/",
+      "source_name": "academictransfer",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "academictransfer-365915",
+      "title": "PhD position AI-driven RAN management schemes for resilient & sustainable 6G",
+      "institution": "University of Twente (UT)",
+      "country_code": "NL",
+      "country": "Netherlands",
+      "region": "Europe",
+      "type": "phd",
+      "research_areas": [
+        "Artificial Intelligence"
+      ],
+      "application_deadline": "2026-12-31",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "fully_funded",
+        "salary_min": 3204.0,
+        "salary_max": 4051.0,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "unknown",
+        "duration_months": null,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [],
+      "official_source_url": "https://www.academictransfer.com/en/jobs/365915/phd-position-ai-driven-ran-management-schemes-for-resilient-sustainable-6g/",
+      "application_url": "https://www.academictransfer.com/en/jobs/365915/phd-position-ai-driven-ran-management-schemes-for-resilient-sustainable-6g/apply/",
+      "source_name": "academictransfer",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "academictransfer-366275",
+      "title": "Postdoctoral researcher in mechanistic interpretability for geometric deep learning",
+      "institution": "University of Amsterdam (UvA)",
+      "country_code": "NL",
+      "country": "Netherlands",
+      "region": "Europe",
+      "type": "postdoc",
+      "research_areas": [
+        "Artificial Intelligence"
+      ],
+      "application_deadline": "2026-12-31",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "paid_position",
+        "salary_min": 3706.0,
+        "salary_max": 5760.0,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "unknown",
+        "duration_months": null,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [],
+      "official_source_url": "https://www.academictransfer.com/en/jobs/366275/postdoctoral-researcher-in-mechanistic-interpretability-for-geometric-deep-learning/",
+      "application_url": "https://www.academictransfer.com/en/jobs/366275/postdoctoral-researcher-in-mechanistic-interpretability-for-geometric-deep-learning/apply/",
+      "source_name": "academictransfer",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
       "id": "inria-2025-08759",
       "title": "Post-Doctoral Research Visit F/M Model placement in inference delivery networks",
       "institution": "Inria",
@@ -127,7 +449,8 @@
       "research_areas": [
         "Artificial Intelligence",
         "Computer Science",
-        "Telecommunications"
+        "Telecommunications",
+        "Optimization and Modelling"
       ],
       "application_deadline": "2026-12-31",
       "deadline_type": "fixed",
@@ -303,7 +626,8 @@
       "research_areas": [
         "Artificial Intelligence",
         "Computer Science",
-        "Data Science"
+        "Data Science",
+        "Optimization and Modelling"
       ],
       "application_deadline": "2026-12-31",
       "deadline_type": "fixed",
@@ -406,7 +730,8 @@
       "region": "Europe",
       "type": "phd",
       "research_areas": [
-        "Computer Science"
+        "Computer Science",
+        "Optimization and Modelling"
       ],
       "application_deadline": "2026-12-31",
       "deadline_type": "fixed",
@@ -530,6 +855,358 @@
       "official_source_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10826",
       "application_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10826/postuler",
       "source_name": "inria",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "academictransfer-363735",
+      "title": "PhD in Fast Controlled Photonic Integrated Switches for High Performance Artificial Intelligence Compute Clusters",
+      "institution": "Eindhoven University of Technology (TU/e)",
+      "country_code": "NL",
+      "country": "Netherlands",
+      "region": "Europe",
+      "type": "phd",
+      "research_areas": [
+        "Artificial Intelligence"
+      ],
+      "application_deadline": "2027-01-03",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "fully_funded",
+        "salary_min": 3204.0,
+        "salary_max": 4051.0,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "unknown",
+        "duration_months": null,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [],
+      "official_source_url": "https://www.academictransfer.com/en/jobs/363735/phd-in-fast-controlled-photonic-integrated-switches-for-high-performance-artificial-intelligence-compute-clusters/",
+      "application_url": "https://www.academictransfer.com/en/jobs/363735/phd-in-fast-controlled-photonic-integrated-switches-for-high-performance-artificial-intelligence-compute-clusters/apply/",
+      "source_name": "academictransfer",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "academictransfer-366034",
+      "title": "Postdoc In Cyber-Physical Wireless Security",
+      "institution": "Eindhoven University of Technology (TU/e)",
+      "country_code": "NL",
+      "country": "Netherlands",
+      "region": "Europe",
+      "type": "postdoc",
+      "research_areas": [
+        "Telecommunications"
+      ],
+      "application_deadline": "2027-01-03",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "paid_position",
+        "salary_min": 4422.0,
+        "salary_max": 5760.0,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "unknown",
+        "duration_months": null,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [],
+      "official_source_url": "https://www.academictransfer.com/en/jobs/366034/postdoc-in-cyber-physical-wireless-security/",
+      "application_url": "https://www.academictransfer.com/en/jobs/366034/postdoc-in-cyber-physical-wireless-security/apply/",
+      "source_name": "academictransfer",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "academictransfer-366281",
+      "title": "PhD In Next-Generation Mechanistic/AI (hybrid) Modeling for Coronary Artery Disease",
+      "institution": "Eindhoven University of Technology (TU/e)",
+      "country_code": "NL",
+      "country": "Netherlands",
+      "region": "Europe",
+      "type": "phd",
+      "research_areas": [
+        "Artificial Intelligence"
+      ],
+      "application_deadline": "2027-01-03",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "fully_funded",
+        "salary_min": 3204.0,
+        "salary_max": 4051.0,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "unknown",
+        "duration_months": null,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [],
+      "official_source_url": "https://www.academictransfer.com/en/jobs/366281/phd-in-next-generation-mechanisticai-hybrid-modeling-for-coronary-artery-disease/",
+      "application_url": "https://www.academictransfer.com/en/jobs/366281/phd-in-next-generation-mechanisticai-hybrid-modeling-for-coronary-artery-disease/apply/",
+      "source_name": "academictransfer",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "academictransfer-366282",
+      "title": "PostDoc In Agentic AI and Clinical Data Infrastructures",
+      "institution": "Eindhoven University of Technology (TU/e)",
+      "country_code": "NL",
+      "country": "Netherlands",
+      "region": "Europe",
+      "type": "postdoc",
+      "research_areas": [
+        "Artificial Intelligence"
+      ],
+      "application_deadline": "2027-01-03",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "paid_position",
+        "salary_min": 4422.0,
+        "salary_max": 5760.0,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "unknown",
+        "duration_months": null,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [],
+      "official_source_url": "https://www.academictransfer.com/en/jobs/366282/postdoc-in-agentic-ai-and-clinical-data-infrastructures/",
+      "application_url": "https://www.academictransfer.com/en/jobs/366282/postdoc-in-agentic-ai-and-clinical-data-infrastructures/apply/",
+      "source_name": "academictransfer",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "academictransfer-366294",
+      "title": "PhD In AI-Driven Decision Support for Cardiac Surgery",
+      "institution": "Eindhoven University of Technology (TU/e)",
+      "country_code": "NL",
+      "country": "Netherlands",
+      "region": "Europe",
+      "type": "phd",
+      "research_areas": [
+        "Artificial Intelligence"
+      ],
+      "application_deadline": "2027-01-03",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "fully_funded",
+        "salary_min": 3204.0,
+        "salary_max": 4051.0,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "unknown",
+        "duration_months": null,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [],
+      "official_source_url": "https://www.academictransfer.com/en/jobs/366294/phd-in-ai-driven-decision-support-for-cardiac-surgery/",
+      "application_url": "https://www.academictransfer.com/en/jobs/366294/phd-in-ai-driven-decision-support-for-cardiac-surgery/apply/",
+      "source_name": "academictransfer",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "academictransfer-366315",
+      "title": "PhD position: Data-driven support for women at work during the menopausal transition",
+      "institution": "University of Twente (UT)",
+      "country_code": "NL",
+      "country": "Netherlands",
+      "region": "Europe",
+      "type": "phd",
+      "research_areas": [
+        "Data Science"
+      ],
+      "application_deadline": "2027-01-03",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "fully_funded",
+        "salary_min": 3204.0,
+        "salary_max": 4051.0,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "unknown",
+        "duration_months": null,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [],
+      "official_source_url": "https://www.academictransfer.com/en/jobs/366315/phd-position-data-driven-support-for-women-at-work-during-the-menopausal-transition/",
+      "application_url": "https://www.academictransfer.com/en/jobs/366315/phd-position-data-driven-support-for-women-at-work-during-the-menopausal-transition/apply/",
+      "source_name": "academictransfer",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "academictransfer-365242",
+      "title": "Postdoc AI-Enabled Decision Support and Data Integration",
+      "institution": "Wageningen University & Research",
+      "country_code": "NL",
+      "country": "Netherlands",
+      "region": "Europe",
+      "type": "postdoc",
+      "research_areas": [
+        "Artificial Intelligence"
+      ],
+      "application_deadline": "2027-01-04",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "paid_position",
+        "salary_min": 3706.0,
+        "salary_max": 5760.0,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "unknown",
+        "duration_months": null,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [],
+      "official_source_url": "https://www.academictransfer.com/en/jobs/365242/postdoc-ai-enabled-decision-support-and-data-integration/",
+      "application_url": "https://www.academictransfer.com/en/jobs/365242/postdoc-ai-enabled-decision-support-and-data-integration/apply/",
+      "source_name": "academictransfer",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "academictransfer-365669",
+      "title": "PhD Position Understanding Incentives for Software Reuse",
+      "institution": "Delft University of Technology (TU Delft)",
+      "country_code": "NL",
+      "country": "Netherlands",
+      "region": "Europe",
+      "type": "phd",
+      "research_areas": [
+        "Computer Science"
+      ],
+      "application_deadline": "2027-01-04",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "fully_funded",
+        "salary_min": 3204.0,
+        "salary_max": 4051.0,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "unknown",
+        "duration_months": null,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [],
+      "official_source_url": "https://www.academictransfer.com/en/jobs/365669/phd-position-understanding-incentives-for-software-reuse/",
+      "application_url": "https://www.academictransfer.com/en/jobs/365669/phd-position-understanding-incentives-for-software-reuse/apply/",
+      "source_name": "academictransfer",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "academictransfer-365745",
+      "title": "PhD Position Statistical and Machine Learning Descriptors for Metallic Microstructures",
+      "institution": "Delft University of Technology (TU Delft)",
+      "country_code": "NL",
+      "country": "Netherlands",
+      "region": "Europe",
+      "type": "phd",
+      "research_areas": [
+        "Artificial Intelligence"
+      ],
+      "application_deadline": "2027-01-04",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "fully_funded",
+        "salary_min": 3204.0,
+        "salary_max": 4051.0,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "unknown",
+        "duration_months": null,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [],
+      "official_source_url": "https://www.academictransfer.com/en/jobs/365745/phd-position-statistical-and-machine-learning-descriptors-for-metallic-microstructures/",
+      "application_url": "https://www.academictransfer.com/en/jobs/365745/phd-position-statistical-and-machine-learning-descriptors-for-metallic-microstructures/apply/",
+      "source_name": "academictransfer",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "academictransfer-366163",
+      "title": "PhD on Hardware-Accelerated Edge AI",
+      "institution": "Eindhoven University of Technology (TU/e)",
+      "country_code": "NL",
+      "country": "Netherlands",
+      "region": "Europe",
+      "type": "phd",
+      "research_areas": [
+        "Artificial Intelligence"
+      ],
+      "application_deadline": "2027-01-04",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "fully_funded",
+        "salary_min": 3204.0,
+        "salary_max": 4051.0,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "unknown",
+        "duration_months": null,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [],
+      "official_source_url": "https://www.academictransfer.com/en/jobs/366163/phd-on-hardware-accelerated-edge-ai/",
+      "application_url": "https://www.academictransfer.com/en/jobs/366163/phd-on-hardware-accelerated-edge-ai/apply/",
+      "source_name": "academictransfer",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "academictransfer-366371",
+      "title": "Postdoc in Deep Learning Propensity Weighting for Radiotherapy",
+      "institution": "University Medical Centre Groningen (UMCG)",
+      "country_code": "NL",
+      "country": "Netherlands",
+      "region": "Europe",
+      "type": "postdoc",
+      "research_areas": [
+        "Artificial Intelligence"
+      ],
+      "application_deadline": "2027-01-04",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "paid_position",
+        "salary_min": 3724.0,
+        "salary_max": 3724.0,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "unknown",
+        "duration_months": null,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [],
+      "official_source_url": "https://www.academictransfer.com/en/jobs/366371/postdoc-in-deep-learning-propensity-weighting-for-radiotherapy/",
+      "application_url": "https://www.academictransfer.com/en/jobs/366371/postdoc-in-deep-learning-propensity-weighting-for-radiotherapy/apply/",
+      "source_name": "academictransfer",
       "date_first_discovered": "2026-12-19",
       "date_last_checked": "2026-12-19",
       "verification_status": "automatically_validated"
@@ -677,6 +1354,38 @@
       "verification_status": "automatically_validated"
     },
     {
+      "id": "academictransfer-365775",
+      "title": "Postdoctoral Researcher: Leadership, AI and the Future of Work",
+      "institution": "Vrije Universiteit Amsterdam (VU)",
+      "country_code": "NL",
+      "country": "Netherlands",
+      "region": "Europe",
+      "type": "postdoc",
+      "research_areas": [
+        "Artificial Intelligence"
+      ],
+      "application_deadline": "2027-01-05",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "paid_position",
+        "salary_min": 3706.0,
+        "salary_max": 5760.0,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "unknown",
+        "duration_months": null,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [],
+      "official_source_url": "https://www.academictransfer.com/en/jobs/365775/postdoctoral-researcher-leadership-ai-and-the-future-of-work/",
+      "application_url": "https://www.academictransfer.com/en/jobs/365775/postdoctoral-researcher-leadership-ai-and-the-future-of-work/apply/",
+      "source_name": "academictransfer",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
       "id": "inria-2026-10798",
       "title": "Post-Doctoral Research Visit F/M Postdoctoral Researcher in Neuro-Symbolic Explainability of Graph Neural Networks",
       "institution": "Inria",
@@ -706,6 +1415,262 @@
       "official_source_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10798",
       "application_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10798/postuler",
       "source_name": "inria",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "academictransfer-365856",
+      "title": "PhD position: Safe deployment of semi-autonomous AI in radiology",
+      "institution": "University Medical Centre Groningen (UMCG)",
+      "country_code": "NL",
+      "country": "Netherlands",
+      "region": "Europe",
+      "type": "phd",
+      "research_areas": [
+        "Artificial Intelligence"
+      ],
+      "application_deadline": "2027-01-07",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "fully_funded",
+        "salary_min": 3217.0,
+        "salary_max": 3217.0,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "unknown",
+        "duration_months": null,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [],
+      "official_source_url": "https://www.academictransfer.com/en/jobs/365856/phd-position-safe-deployment-of-semi-autonomous-ai-in-radiology/",
+      "application_url": "https://www.academictransfer.com/en/jobs/365856/phd-position-safe-deployment-of-semi-autonomous-ai-in-radiology/apply/",
+      "source_name": "academictransfer",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "academictransfer-365988",
+      "title": "PhD position in flexible printed electronics and sensing for smart vascular impl",
+      "institution": "University Medical Centre Groningen (UMCG)",
+      "country_code": "NL",
+      "country": "Netherlands",
+      "region": "Europe",
+      "type": "phd",
+      "research_areas": [
+        "Electrical Engineering"
+      ],
+      "application_deadline": "2027-01-13",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "fully_funded",
+        "salary_min": 3217.0,
+        "salary_max": 3217.0,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "unknown",
+        "duration_months": null,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [],
+      "official_source_url": "https://www.academictransfer.com/en/jobs/365988/phd-position-in-flexible-printed-electronics-and-sensing-for-smart-vascular-impl/",
+      "application_url": "https://www.academictransfer.com/en/jobs/365988/phd-position-in-flexible-printed-electronics-and-sensing-for-smart-vascular-impl/apply/",
+      "source_name": "academictransfer",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "academictransfer-365229",
+      "title": "Two PhD Positions in AI for Science at the University of Amsterdam",
+      "institution": "University of Amsterdam (UvA)",
+      "country_code": "NL",
+      "country": "Netherlands",
+      "region": "Europe",
+      "type": "phd",
+      "research_areas": [
+        "Artificial Intelligence"
+      ],
+      "application_deadline": "2027-01-15",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "fully_funded",
+        "salary_min": 3204.0,
+        "salary_max": 4051.0,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "unknown",
+        "duration_months": null,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [],
+      "official_source_url": "https://www.academictransfer.com/en/jobs/365229/two-phd-positions-in-ai-for-science-at-the-university-of-amsterdam/",
+      "application_url": "https://www.academictransfer.com/en/jobs/365229/two-phd-positions-in-ai-for-science-at-the-university-of-amsterdam/apply/",
+      "source_name": "academictransfer",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "academictransfer-366084",
+      "title": "PhD Position Computer Security and Applied Cryptography",
+      "institution": "Delft University of Technology (TU Delft)",
+      "country_code": "NL",
+      "country": "Netherlands",
+      "region": "Europe",
+      "type": "phd",
+      "research_areas": [
+        "Cybersecurity"
+      ],
+      "application_deadline": "2027-01-15",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "fully_funded",
+        "salary_min": 3204.0,
+        "salary_max": 4051.0,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "unknown",
+        "duration_months": null,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [],
+      "official_source_url": "https://www.academictransfer.com/en/jobs/366084/phd-position-computer-security-and-applied-cryptography/",
+      "application_url": "https://www.academictransfer.com/en/jobs/366084/phd-position-computer-security-and-applied-cryptography/apply/",
+      "source_name": "academictransfer",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "academictransfer-366090",
+      "title": "PhD in Bayesian Statistics and Deep Learning",
+      "institution": "University of Amsterdam (UvA)",
+      "country_code": "NL",
+      "country": "Netherlands",
+      "region": "Europe",
+      "type": "phd",
+      "research_areas": [
+        "Artificial Intelligence"
+      ],
+      "application_deadline": "2027-01-15",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "fully_funded",
+        "salary_min": 3204.0,
+        "salary_max": 4051.0,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "unknown",
+        "duration_months": null,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [],
+      "official_source_url": "https://www.academictransfer.com/en/jobs/366090/phd-in-bayesian-statistics-and-deep-learning/",
+      "application_url": "https://www.academictransfer.com/en/jobs/366090/phd-in-bayesian-statistics-and-deep-learning/apply/",
+      "source_name": "academictransfer",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "academictransfer-366105",
+      "title": "PhD position in Responsible AI",
+      "institution": "University of Groningen",
+      "country_code": "NL",
+      "country": "Netherlands",
+      "region": "Europe",
+      "type": "phd",
+      "research_areas": [
+        "Artificial Intelligence"
+      ],
+      "application_deadline": "2027-01-15",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "fully_funded",
+        "salary_min": 3204.0,
+        "salary_max": 4051.0,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "unknown",
+        "duration_months": null,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [],
+      "official_source_url": "https://www.academictransfer.com/en/jobs/366105/phd-position-in-responsible-ai/",
+      "application_url": "https://www.academictransfer.com/en/jobs/366105/phd-position-in-responsible-ai/apply/",
+      "source_name": "academictransfer",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "academictransfer-366229",
+      "title": "PhD Position Biodegradable Wireless Implants for Peripheral Nerve Regeneration",
+      "institution": "Delft University of Technology (TU Delft)",
+      "country_code": "NL",
+      "country": "Netherlands",
+      "region": "Europe",
+      "type": "phd",
+      "research_areas": [
+        "Telecommunications"
+      ],
+      "application_deadline": "2027-01-15",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "fully_funded",
+        "salary_min": 3204.0,
+        "salary_max": 4051.0,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "unknown",
+        "duration_months": null,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [],
+      "official_source_url": "https://www.academictransfer.com/en/jobs/366229/phd-position-biodegradable-wireless-implants-for-peripheral-nerve-regeneration/",
+      "application_url": "https://www.academictransfer.com/en/jobs/366229/phd-position-biodegradable-wireless-implants-for-peripheral-nerve-regeneration/apply/",
+      "source_name": "academictransfer",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "academictransfer-366477",
+      "title": "PhD Candidate in 3D integrative mass spectrometry based molecular imaging and automation",
+      "institution": "Maastricht University (UM)",
+      "country_code": "NL",
+      "country": "Netherlands",
+      "region": "Europe",
+      "type": "phd",
+      "research_areas": [
+        "Control and Automation"
+      ],
+      "application_deadline": "2027-01-15",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "fully_funded",
+        "salary_min": 3204.0,
+        "salary_max": 4051.0,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "unknown",
+        "duration_months": null,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [],
+      "official_source_url": "https://www.academictransfer.com/en/jobs/366477/phd-candidate-in-3d-integrative-mass-spectrometry-based-molecular-imaging-and-automation/",
+      "application_url": "https://www.academictransfer.com/en/jobs/366477/phd-candidate-in-3d-integrative-mass-spectrometry-based-molecular-imaging-and-automation/apply/",
+      "source_name": "academictransfer",
       "date_first_discovered": "2026-12-19",
       "date_last_checked": "2026-12-19",
       "verification_status": "automatically_validated"
@@ -741,6 +1706,201 @@
       "official_source_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10786",
       "application_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10786/postuler",
       "source_name": "inria",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "inria-2026-10830",
+      "title": "Post-Doctoral Research Visit F/M Calibrating stochastic closure models for ocean simulation",
+      "institution": "Inria",
+      "country_code": "FR",
+      "country": "France",
+      "region": "Europe",
+      "type": "postdoc",
+      "research_areas": [
+        "Optimization and Modelling"
+      ],
+      "application_deadline": "2027-01-15",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "paid_position",
+        "salary_min": null,
+        "salary_max": null,
+        "currency": null,
+        "payment_period": "unknown",
+        "gross_net": "unknown",
+        "duration_months": 24,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [
+        "Access requires authorization from the unit director after a favourable Ministerial decision; an unfavourable decision cancels the appointment."
+      ],
+      "official_source_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10830",
+      "application_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10830/postuler",
+      "source_name": "inria",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "academictransfer-362809",
+      "title": "PhD position in IC Design group",
+      "institution": "University of Twente (UT)",
+      "country_code": "NL",
+      "country": "Netherlands",
+      "region": "Europe",
+      "type": "phd",
+      "research_areas": [
+        "Electrical Engineering"
+      ],
+      "application_deadline": "2027-01-16",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "fully_funded",
+        "salary_min": 3204.0,
+        "salary_max": 4051.0,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "unknown",
+        "duration_months": null,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [],
+      "official_source_url": "https://www.academictransfer.com/en/jobs/362809/phd-position-in-ic-design-group/",
+      "application_url": "https://www.academictransfer.com/en/jobs/362809/phd-position-in-ic-design-group/apply/",
+      "source_name": "academictransfer",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "academictransfer-366452",
+      "title": "Two PhD Positions Cyber Security of Digital Substations for Power Grids Using AI",
+      "institution": "Delft University of Technology (TU Delft)",
+      "country_code": "NL",
+      "country": "Netherlands",
+      "region": "Europe",
+      "type": "phd",
+      "research_areas": [
+        "Artificial Intelligence",
+        "Cybersecurity"
+      ],
+      "application_deadline": "2027-01-17",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "fully_funded",
+        "salary_min": 3204.0,
+        "salary_max": 4051.0,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "unknown",
+        "duration_months": null,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [],
+      "official_source_url": "https://www.academictransfer.com/en/jobs/366452/two-phd-positions-cyber-security-of-digital-substations-for-power-grids-using-ai/",
+      "application_url": "https://www.academictransfer.com/en/jobs/366452/two-phd-positions-cyber-security-of-digital-substations-for-power-grids-using-ai/apply/",
+      "source_name": "academictransfer",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "academictransfer-366453",
+      "title": "Two PhD Positions Power System Resilience to Cyber Attacks Using AI",
+      "institution": "Delft University of Technology (TU Delft)",
+      "country_code": "NL",
+      "country": "Netherlands",
+      "region": "Europe",
+      "type": "phd",
+      "research_areas": [
+        "Artificial Intelligence"
+      ],
+      "application_deadline": "2027-01-17",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "fully_funded",
+        "salary_min": 3204.0,
+        "salary_max": 4051.0,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "unknown",
+        "duration_months": null,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [],
+      "official_source_url": "https://www.academictransfer.com/en/jobs/366453/two-phd-positions-power-system-resilience-to-cyber-attacks-using-ai/",
+      "application_url": "https://www.academictransfer.com/en/jobs/366453/two-phd-positions-power-system-resilience-to-cyber-attacks-using-ai/apply/",
+      "source_name": "academictransfer",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "academictransfer-366510",
+      "title": "Postdoc in Human-Centred AI: Behavioural Interpretation, Explainability and AI Literacy",
+      "institution": "Eindhoven University of Technology (TU/e)",
+      "country_code": "NL",
+      "country": "Netherlands",
+      "region": "Europe",
+      "type": "postdoc",
+      "research_areas": [
+        "Artificial Intelligence"
+      ],
+      "application_deadline": "2027-01-17",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "paid_position",
+        "salary_min": 4422.0,
+        "salary_max": 5760.0,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "unknown",
+        "duration_months": null,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [],
+      "official_source_url": "https://www.academictransfer.com/en/jobs/366510/postdoc-in-human-centred-ai-behavioural-interpretation-explainability-and-ai-literacy/",
+      "application_url": "https://www.academictransfer.com/en/jobs/366510/postdoc-in-human-centred-ai-behavioural-interpretation-explainability-and-ai-literacy/apply/",
+      "source_name": "academictransfer",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "academictransfer-366548",
+      "title": "Postdoc In Vision-Action Models for Industrial Robotic Manipulation",
+      "institution": "Eindhoven University of Technology (TU/e)",
+      "country_code": "NL",
+      "country": "Netherlands",
+      "region": "Europe",
+      "type": "postdoc",
+      "research_areas": [
+        "Robotics"
+      ],
+      "application_deadline": "2027-01-17",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "paid_position",
+        "salary_min": 4422.0,
+        "salary_max": 5760.0,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "unknown",
+        "duration_months": null,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [],
+      "official_source_url": "https://www.academictransfer.com/en/jobs/366548/postdoc-in-vision-action-models-for-industrial-robotic-manipulation/",
+      "application_url": "https://www.academictransfer.com/en/jobs/366548/postdoc-in-vision-action-models-for-industrial-robotic-manipulation/apply/",
+      "source_name": "academictransfer",
       "date_first_discovered": "2026-12-19",
       "date_last_checked": "2026-12-19",
       "verification_status": "automatically_validated"
@@ -790,7 +1950,8 @@
       "research_areas": [
         "Artificial Intelligence",
         "Computer Science",
-        "Data Visualization"
+        "Data Visualization",
+        "Optimization and Modelling"
       ],
       "application_deadline": "2027-01-17",
       "deadline_type": "fixed",
@@ -824,7 +1985,8 @@
       "region": "Europe",
       "type": "postdoc",
       "research_areas": [
-        "Artificial Intelligence"
+        "Artificial Intelligence",
+        "Optimization and Modelling"
       ],
       "application_deadline": "2027-01-17",
       "deadline_type": "fixed",
@@ -845,6 +2007,38 @@
       "official_source_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10844",
       "application_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10844/postuler",
       "source_name": "inria",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "academictransfer-366316",
+      "title": "PhD position ‘Restoring victims’ agency and communion through AI simulated encounters: VR-aided victim-offender mediation’",
+      "institution": "University of Twente (UT)",
+      "country_code": "NL",
+      "country": "Netherlands",
+      "region": "Europe",
+      "type": "phd",
+      "research_areas": [
+        "Artificial Intelligence"
+      ],
+      "application_deadline": "2027-01-25",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "fully_funded",
+        "salary_min": 3204.0,
+        "salary_max": 4051.0,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "unknown",
+        "duration_months": null,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [],
+      "official_source_url": "https://www.academictransfer.com/en/jobs/366316/phd-position-restoring-victims-agency-and-communion-through-ai-simulated-encounters-vr-aided-victim-offender-mediation/",
+      "application_url": "https://www.academictransfer.com/en/jobs/366316/phd-position-restoring-victims-agency-and-communion-through-ai-simulated-encounters-vr-aided-victim-offender-mediation/apply/",
+      "source_name": "academictransfer",
       "date_first_discovered": "2026-12-19",
       "date_last_checked": "2026-12-19",
       "verification_status": "automatically_validated"
@@ -886,6 +2080,102 @@
       "verification_status": "automatically_validated"
     },
     {
+      "id": "academictransfer-366067",
+      "title": "PhD candidate in sustainability assessment of electronics made from leaves (1.0 FTE)",
+      "institution": "Leiden University",
+      "country_code": "NL",
+      "country": "Netherlands",
+      "region": "Europe",
+      "type": "phd",
+      "research_areas": [
+        "Electrical Engineering"
+      ],
+      "application_deadline": "2027-01-28",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "fully_funded",
+        "salary_min": 3204.0,
+        "salary_max": 4051.0,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "unknown",
+        "duration_months": null,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [],
+      "official_source_url": "https://www.academictransfer.com/en/jobs/366067/phd-candidate-in-sustainability-assessment-of-electronics-made-from-leaves-10-fte/",
+      "application_url": "https://www.academictransfer.com/en/jobs/366067/phd-candidate-in-sustainability-assessment-of-electronics-made-from-leaves-10-fte/apply/",
+      "source_name": "academictransfer",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "academictransfer-366544",
+      "title": "Postdoc in sustainability assessment of electronics made from leaves (1.0 FTE)",
+      "institution": "Leiden University",
+      "country_code": "NL",
+      "country": "Netherlands",
+      "region": "Europe",
+      "type": "postdoc",
+      "research_areas": [
+        "Electrical Engineering"
+      ],
+      "application_deadline": "2027-01-28",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "paid_position",
+        "salary_min": 3706.0,
+        "salary_max": 5760.0,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "unknown",
+        "duration_months": null,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [],
+      "official_source_url": "https://www.academictransfer.com/en/jobs/366544/postdoc-in-sustainability-assessment-of-electronics-made-from-leaves-10-fte/",
+      "application_url": "https://www.academictransfer.com/en/jobs/366544/postdoc-in-sustainability-assessment-of-electronics-made-from-leaves-10-fte/apply/",
+      "source_name": "academictransfer",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "academictransfer-366164",
+      "title": "PhD in Super-Resolution microscopy of clinical biopsies for AI-driven precision medicine",
+      "institution": "Eindhoven University of Technology (TU/e)",
+      "country_code": "NL",
+      "country": "Netherlands",
+      "region": "Europe",
+      "type": "phd",
+      "research_areas": [
+        "Artificial Intelligence"
+      ],
+      "application_deadline": "2027-01-30",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "fully_funded",
+        "salary_min": 3204.0,
+        "salary_max": 4051.0,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "unknown",
+        "duration_months": null,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [],
+      "official_source_url": "https://www.academictransfer.com/en/jobs/366164/phd-in-super-resolution-microscopy-of-clinical-biopsies-for-ai-driven-precision-medicine/",
+      "application_url": "https://www.academictransfer.com/en/jobs/366164/phd-in-super-resolution-microscopy-of-clinical-biopsies-for-ai-driven-precision-medicine/apply/",
+      "source_name": "academictransfer",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
       "id": "academictransfer-366671",
       "title": "PhD Position on Self-healing, energy-aware non-terrestrial networks for 6G",
       "institution": "University of Twente (UT)",
@@ -910,6 +2200,165 @@
       "eligibility_restrictions": [],
       "official_source_url": "https://www.academictransfer.com/en/jobs/366671/phd-position-on-self-healing-energy-aware-non-terrestrial-networks-for-6g/",
       "application_url": "https://www.academictransfer.com/en/jobs/366671/phd-position-on-self-healing-energy-aware-non-terrestrial-networks-for-6g/apply/",
+      "source_name": "academictransfer",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "academictransfer-365894",
+      "title": "PhD researcher on AI-assisted reverse engineering of integrated circuits (1 FTE)",
+      "institution": "Tilburg University",
+      "country_code": "NL",
+      "country": "Netherlands",
+      "region": "Europe",
+      "type": "phd",
+      "research_areas": [
+        "Artificial Intelligence",
+        "Electrical Engineering"
+      ],
+      "application_deadline": "2027-01-31",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "fully_funded",
+        "salary_min": 3059.0,
+        "salary_max": 3881.0,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "unknown",
+        "duration_months": null,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [],
+      "official_source_url": "https://www.academictransfer.com/en/jobs/365894/phd-researcher-on-ai-assisted-reverse-engineering-of-integrated-circuits-1-fte/",
+      "application_url": "https://www.academictransfer.com/en/jobs/365894/phd-researcher-on-ai-assisted-reverse-engineering-of-integrated-circuits-1-fte/apply/",
+      "source_name": "academictransfer",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "academictransfer-366266",
+      "title": "PhD Position World Models and Control for Complex Robot Embodiments",
+      "institution": "Delft University of Technology (TU Delft)",
+      "country_code": "NL",
+      "country": "Netherlands",
+      "region": "Europe",
+      "type": "phd",
+      "research_areas": [
+        "Robotics"
+      ],
+      "application_deadline": "2027-01-31",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "fully_funded",
+        "salary_min": 3204.0,
+        "salary_max": 4051.0,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "unknown",
+        "duration_months": null,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [],
+      "official_source_url": "https://www.academictransfer.com/en/jobs/366266/phd-position-world-models-and-control-for-complex-robot-embodiments/",
+      "application_url": "https://www.academictransfer.com/en/jobs/366266/phd-position-world-models-and-control-for-complex-robot-embodiments/apply/",
+      "source_name": "academictransfer",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "academictransfer-366394",
+      "title": "PhD Position Digital Twin Classic/Quantum Networks",
+      "institution": "University of Amsterdam (UvA)",
+      "country_code": "NL",
+      "country": "Netherlands",
+      "region": "Europe",
+      "type": "phd",
+      "research_areas": [],
+      "application_deadline": "2027-01-31",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "fully_funded",
+        "salary_min": 3204.0,
+        "salary_max": 4051.0,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "unknown",
+        "duration_months": null,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [],
+      "official_source_url": "https://www.academictransfer.com/en/jobs/366394/phd-position-digital-twin-classicquantum-networks/",
+      "application_url": "https://www.academictransfer.com/en/jobs/366394/phd-position-digital-twin-classicquantum-networks/apply/",
+      "source_name": "academictransfer",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "academictransfer-366454",
+      "title": "PhD Candidate – Interactive Explainable AI for Dynamic Risk Prediction: Counterfactual Reasoning and User Interfaces",
+      "institution": "Leiden University Medical Center (LUMC)",
+      "country_code": "NL",
+      "country": "Netherlands",
+      "region": "Europe",
+      "type": "phd",
+      "research_areas": [
+        "Artificial Intelligence"
+      ],
+      "application_deadline": "2027-01-31",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "fully_funded",
+        "salary_min": 3217.0,
+        "salary_max": 4077.0,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "unknown",
+        "duration_months": null,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [],
+      "official_source_url": "https://www.academictransfer.com/en/jobs/366454/phd-candidate-interactive-explainable-ai-for-dynamic-risk-prediction-counterfactual-reasoning-and-user-interfaces/",
+      "application_url": "https://www.academictransfer.com/en/jobs/366454/phd-candidate-interactive-explainable-ai-for-dynamic-risk-prediction-counterfactual-reasoning-and-user-interfaces/apply/",
+      "source_name": "academictransfer",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "academictransfer-366593",
+      "title": "PhD position in low-power edge AI for wildlife monitoring",
+      "institution": "University of Twente (UT)",
+      "country_code": "NL",
+      "country": "Netherlands",
+      "region": "Europe",
+      "type": "phd",
+      "research_areas": [
+        "Artificial Intelligence"
+      ],
+      "application_deadline": "2027-01-31",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "fully_funded",
+        "salary_min": 3204.0,
+        "salary_max": 4051.0,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "unknown",
+        "duration_months": null,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [],
+      "official_source_url": "https://www.academictransfer.com/en/jobs/366593/phd-position-in-low-power-edge-ai-for-wildlife-monitoring/",
+      "application_url": "https://www.academictransfer.com/en/jobs/366593/phd-position-in-low-power-edge-ai-for-wildlife-monitoring/apply/",
       "source_name": "academictransfer",
       "date_first_discovered": "2026-12-19",
       "date_last_checked": "2026-12-19",
@@ -945,6 +2394,38 @@
       "official_source_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10557",
       "application_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10557/postuler",
       "source_name": "inria",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "academictransfer-366443",
+      "title": "PhD student (m/f/x) on the subject of Generative AI and more",
+      "institution": "Centrum Wiskunde en Informatica (CWI)",
+      "country_code": "NL",
+      "country": "Netherlands",
+      "region": "Europe",
+      "type": "phd",
+      "research_areas": [
+        "Artificial Intelligence"
+      ],
+      "application_deadline": "2027-02-01",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "fully_funded",
+        "salary_min": 2407.0,
+        "salary_max": 3989.0,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "unknown",
+        "duration_months": null,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [],
+      "official_source_url": "https://www.academictransfer.com/en/jobs/366443/phd-student-mfx-on-the-subject-of-generative-ai-and-more/",
+      "application_url": "https://www.academictransfer.com/en/jobs/366443/phd-student-mfx-on-the-subject-of-generative-ai-and-more/apply/",
+      "source_name": "academictransfer",
       "date_first_discovered": "2026-12-19",
       "date_last_checked": "2026-12-19",
       "verification_status": "automatically_validated"
@@ -986,6 +2467,136 @@
       "verification_status": "automatically_validated"
     },
     {
+      "id": "inria-2026-10831",
+      "title": "PhD Position F/M Inverse problems for stochastic models under location uncertainty applied to ocean dynamics",
+      "institution": "Inria",
+      "country_code": "FR",
+      "country": "France",
+      "region": "Europe",
+      "type": "phd",
+      "research_areas": [
+        "Optimization and Modelling"
+      ],
+      "application_deadline": "2027-02-15",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "fully_funded",
+        "salary_min": 2300.0,
+        "salary_max": null,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "gross",
+        "duration_months": 36,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [
+        "Access requires authorization from the unit director after a favourable Ministerial decision; an unfavourable decision cancels the appointment."
+      ],
+      "official_source_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10831",
+      "application_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10831/postuler",
+      "source_name": "inria",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "academictransfer-366590",
+      "title": "PhD Candidate to develop a 4-year PhD project on the topic: Who Holds the Power? Public–Private Partnerships in the Age of AI",
+      "institution": "Tilburg University",
+      "country_code": "NL",
+      "country": "Netherlands",
+      "region": "Europe",
+      "type": "phd",
+      "research_areas": [
+        "Artificial Intelligence"
+      ],
+      "application_deadline": "2027-02-19",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "fully_funded",
+        "salary_min": 3204.0,
+        "salary_max": 4051.0,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "unknown",
+        "duration_months": null,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [],
+      "official_source_url": "https://www.academictransfer.com/en/jobs/366590/phd-candidate-to-develop-a-4-year-phd-project-on-the-topic-who-holds-the-power-publicprivate-partnerships-in-the-age-of-ai/",
+      "application_url": "https://www.academictransfer.com/en/jobs/366590/phd-candidate-to-develop-a-4-year-phd-project-on-the-topic-who-holds-the-power-publicprivate-partnerships-in-the-age-of-ai/apply/",
+      "source_name": "academictransfer",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "academictransfer-366632",
+      "title": "PhD position in Event-Based Optical Flow and Egomotion Estimation for Robot Navigation",
+      "institution": "University of Groningen",
+      "country_code": "NL",
+      "country": "Netherlands",
+      "region": "Europe",
+      "type": "phd",
+      "research_areas": [
+        "Robotics"
+      ],
+      "application_deadline": "2027-02-26",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "fully_funded",
+        "salary_min": 3204.0,
+        "salary_max": 4051.0,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "unknown",
+        "duration_months": null,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [],
+      "official_source_url": "https://www.academictransfer.com/en/jobs/366632/phd-position-in-event-based-optical-flow-and-egomotion-estimation-for-robot-navigation/",
+      "application_url": "https://www.academictransfer.com/en/jobs/366632/phd-position-in-event-based-optical-flow-and-egomotion-estimation-for-robot-navigation/apply/",
+      "source_name": "academictransfer",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "academictransfer-365986",
+      "title": "Postdoc in Artificial Intelligence-Assisted Molecular Simulations",
+      "institution": "University of Groningen",
+      "country_code": "NL",
+      "country": "Netherlands",
+      "region": "Europe",
+      "type": "postdoc",
+      "research_areas": [
+        "Artificial Intelligence"
+      ],
+      "application_deadline": "2027-02-28",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "paid_position",
+        "salary_min": 4422.0,
+        "salary_max": 4763.0,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "unknown",
+        "duration_months": null,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [],
+      "official_source_url": "https://www.academictransfer.com/en/jobs/365986/postdoc-in-artificial-intelligence-assisted-molecular-simulations/",
+      "application_url": "https://www.academictransfer.com/en/jobs/365986/postdoc-in-artificial-intelligence-assisted-molecular-simulations/apply/",
+      "source_name": "academictransfer",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
       "id": "inria-2026-10243",
       "title": "Post-Doctoral Research Visit F/M Postdoctoral position in Quantum Information Theory",
       "institution": "Inria",
@@ -995,7 +2606,8 @@
       "type": "postdoc",
       "research_areas": [
         "Computer Science",
-        "Cybersecurity"
+        "Cybersecurity",
+        "Optimization and Modelling"
       ],
       "application_deadline": "2027-02-28",
       "deadline_type": "fixed",
@@ -1084,6 +2696,38 @@
       "official_source_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10766",
       "application_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10766/postuler",
       "source_name": "inria",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "academictransfer-365626",
+      "title": "PhD: AI for early detection of cardiometabolic diseases using oral health data",
+      "institution": "Vrije Universiteit Amsterdam (VU)",
+      "country_code": "NL",
+      "country": "Netherlands",
+      "region": "Europe",
+      "type": "phd",
+      "research_areas": [
+        "Artificial Intelligence"
+      ],
+      "application_deadline": "2027-03-01",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "fully_funded",
+        "salary_min": 3204.0,
+        "salary_max": 4051.0,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "unknown",
+        "duration_months": null,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [],
+      "official_source_url": "https://www.academictransfer.com/en/jobs/365626/phd-ai-for-early-detection-of-cardiometabolic-diseases-using-oral-health-data/",
+      "application_url": "https://www.academictransfer.com/en/jobs/365626/phd-ai-for-early-detection-of-cardiometabolic-diseases-using-oral-health-data/apply/",
+      "source_name": "academictransfer",
       "date_first_discovered": "2026-12-19",
       "date_last_checked": "2026-12-19",
       "verification_status": "automatically_validated"
