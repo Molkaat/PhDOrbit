@@ -2,6 +2,10 @@
 
 PhDOrbit publishes factual summaries of public academic vacancy listings.
 
+The MIT license covers original PhDOrbit project materials as applicable; it
+does not grant rights to third-party vacancy descriptions or data. Third-party
+information remains subject to the applicable source terms.
+
 ## What is published
 
 - Institution and country
