@@ -604,7 +604,7 @@
 
     var more = $('show-more');
     more.hidden = currentRows.length <= visibleLimit;
-    more.textContent = 'Show more results (' + (currentRows.length - visibleLimit) + ' remaining)';
+    more.textContent = 'Show more results (' + Math.max(0, currentRows.length - visibleLimit) + ' remaining)';
 
     renderEmpty(count);
     renderControls();
