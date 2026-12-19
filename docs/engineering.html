@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#102a43">
+  <title>Engineering: how PhDOrbit works</title>
+  <meta name="description" content="How PhDOrbit collects, validates and publishes funded research positions: architecture, data pipeline, technology choices, reliability and security.">
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="./" aria-label="PhDOrbit home">
+        <img src="logo.svg" width="32" height="32" alt="">
+        <span>PhDOrbit</span>
+      </a>
+      <nav class="site-nav site-nav-simple" aria-label="Main">
+        <a href="./">Back to opportunities</a>
+        <a class="button button-quiet" href="https://github.com/Molkaat/PhDOrbit" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="m12 3.5 2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.9l-5.2 2.8 1-5.9-4.3-4.1 5.9-.8z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>Star on GitHub<span class="visually-hidden"> (opens in a new tab)</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="eng-hero">
+      <div class="container">
+        <p class="eyebrow">Engineering</p>
+        <h1>How PhDOrbit works</h1>
+        <p class="lead">PhDOrbit is an automated data pipeline with a static front end. Every day it collects positions from official sources, checks each one against a written publication policy, and publishes only what passes. The website you browse is the last step of that pipeline, not the whole of it.</p>
+        <ul class="fact-row">
+          <li><strong>Private engine, public snapshot.</strong> Collection code and working data stay private. Only an allowlisted export is published.</li>
+          <li><strong>Evidence for every fact.</strong> Funding and deadlines link to the official page that states them.</li>
+          <li><strong>Fails closed.</strong> When a check fails, nothing new is published and earlier valid data stays.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="info" id="architecture" aria-labelledby="architecture-title">
+      <div class="container">
+        <h2 id="architecture-title">System architecture</h2>
+        <p>A private repository holds the engine and the source of truth. A scheduled GitHub Actions workflow runs it, and an allowlisted exporter updates the public repository, which GitHub Pages serves as a static site.</p>
+        <figure class="diagram">
+          <div class="diagram-scroll" role="region" aria-label="System architecture diagram, scrollable" tabindex="0">
+            <img src="architecture.svg" width="1283" height="988" alt="System architecture. Official sources and a daily GitHub Actions workflow feed a private repository containing the collection and validation engine, canonical records, output generators, offline tests and an allowlisted exporter. The exporter commits to a public repository with the README, listings, site files and public JSON, which GitHub Pages serves to applicants. Applicants send corrections as issues.">
+          </div>
+          <figcaption><a href="architecture.svg">Open the architecture diagram full size</a></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="info" id="pipeline" aria-labelledby="pipeline-title">
+      <div class="container">
+        <h2 id="pipeline-title">Data processing pipeline</h2>
+        <p>Eight stages turn public vacancy pages into published listings. A record that fails a rule waits in a queue with the reason recorded. A source that fails leaves previous data untouched.</p>
+        <figure class="diagram">
+          <div class="diagram-scroll" role="region" aria-label="Data pipeline diagram, scrollable" tabindex="0">
+            <img src="pipeline.svg" width="1327" height="1090" alt="Data pipeline in eight stages: discovery, extraction, normalization, validation gate, duplicate detection, maintenance, generation, and verification and publication. Records that fail a rule or look like duplicates are held in the candidate queue. A source failure or stale cache keeps previous valid data with no refresh and no closure.">
+          </div>
+          <figcaption><a href="pipeline.svg">Open the pipeline diagram full size</a></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="info" id="stack" aria-labelledby="stack-title">
+      <div class="container">
+        <h2 id="stack-title">Technology stack</h2>
+        <div class="card-grid">
+          <article class="card"><h3>Python 3.11</h3><p>Collection, extraction, validation and generation. Strong parsing and HTTP libraries, and the same code runs locally and in CI.</p></article>
+          <article class="card"><h3>Pydantic schema</h3><p>One strict, typed record format between extraction and publication. Bad data fails at the boundary, not on the website.</p></article>
+          <article class="card"><h3>requests and a persistent cache</h3><p>Bounded cache lifetime, retries with backoff, robots.txt checks and rate limits, written once for every source.</p></article>
+          <article class="card"><h3>JSON in Git</h3><p>Small, diffable records with history and rollback, and nothing to operate. Right for the current size, with known limits.</p></article>
+          <article class="card"><h3>GitHub Actions</h3><p>Daily schedule, gating between steps and logs, with no servers to run.</p></article>
+          <article class="card"><h3>Static site, vanilla JavaScript</h3><p>No backend, no tracking, no framework or build step, and a strict content security policy.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="info" id="challenges" aria-labelledby="challenges-title">
+      <div class="container">
+        <h2 id="challenges-title">Main engineering challenges</h2>
+        <div class="card-grid">
+          <article class="card"><h3>Every source looks different</h3><p>One adapter per source behind a shared contract. Networking, politeness and caching are written once.</p></article>
+          <article class="card"><h3>Funding is often unclear</h3><p>Funding status, amount, period and currency are separate fields. Unknown stays unknown and nothing is inferred.</p></article>
+          <article class="card"><h3>Stale data looks like fresh data</h3><p>A scan that used an expired cached copy is flagged. It cannot refresh or close records.</p></article>
+          <article class="card"><h3>Sources fail</h3><p>A failed request is never treated as a closed vacancy. Records close only when a fresh, successful listing no longer contains them.</p></article>
+          <article class="card"><h3>Duplicates</h3><p>Matching by source identifier, canonical URL, and title with institution and country. Possible duplicates are held, not merged.</p></article>
+          <article class="card"><h3>Crawling restrictions</h3><p>Public pages only, robots.txt and crawl delays respected, no forms or application endpoints. Sources that disallow collection stay off.</p></article>
+          <article class="card"><h3>Publishing from a private repository</h3><p>An allowlist exporter that rejects unexpected files, symlinks and path escapes, and never deletes.</p></article>
+          <article class="card"><h3>Freshness without daily review</h3><p>Records need a successful check within 14 days. The site hides passed deadlines and warns when data is old.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="info" id="reliability" aria-labelledby="reliability-title">
+      <div class="container narrow">
+        <h2 id="reliability-title">Testing, reliability and automation</h2>
+        <ul class="plain-list">
+          <li>An offline test suite of 81 tests (as of 2026-12-19) runs in about a second and gates every daily run. It covers the schema, the publication policy, source adapters against saved real pages, duplicate matching, failure handling and the public exporter.</li>
+          <li>Each pipeline step reports its own outcome. Committing data and publishing require every gating step to succeed.</li>
+          <li>Runs are serialized, so two executions cannot publish at once.</li>
+          <li>Vacancy text and links are treated as untrusted. The site inserts text, not HTML, and allows only HTTPS links.</li>
+          <li>Separate credentials: the engine can write only to its own repository, and a narrowly scoped credential is used only for the public export.</li>
+        </ul>
+        <p class="callout">Automatic validation is not individual human review. Funding, deadlines and eligibility should always be confirmed on the institution's official page.</p>
+        <p>Current limits: a small number of sources, rule-based extraction that needs updating when a source changes its layout, and JSON-in-Git storage that suits hundreds or thousands of records, not millions. The case study lists them in full.</p>
+      </div>
+    </section>
+
+    <section class="info" id="docs" aria-labelledby="docs-title">
+      <div class="container narrow">
+        <h2 id="docs-title">Read more</h2>
+        <ul class="link-list">
+          <li><a href="https://github.com/Molkaat/PhDOrbit/blob/main/docs/ARCHITECTURE.md" target="_blank" rel="noopener noreferrer">Architecture documentation<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+          <li><a href="https://github.com/Molkaat/PhDOrbit/blob/main/docs/ENGINEERING.md" target="_blank" rel="noopener noreferrer">Engineering case study<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+          <li><a href="https://github.com/Molkaat/PhDOrbit/blob/main/docs/DATA_POLICY.md" target="_blank" rel="noopener noreferrer">Public data policy<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+          <li><a href="https://github.com/Molkaat/PhDOrbit" target="_blank" rel="noopener noreferrer">GitHub repository<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>PhDOrbit is not affiliated with the institutions listed. Details can change or close without notice.</p>
+      <p class="footer-links">
+        <a href="./">Opportunities</a>
+        <a href="https://github.com/Molkaat/PhDOrbit" target="_blank" rel="noopener noreferrer">GitHub<span class="visually-hidden"> (opens in a new tab)</span></a>
+        <a href="https://github.com/Molkaat/PhDOrbit/blob/main/docs/DATA_POLICY.md" target="_blank" rel="noopener noreferrer">Data policy<span class="visually-hidden"> (opens in a new tab)</span></a>
+        <a href="https://github.com/Molkaat/PhDOrbit/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">MIT license<span class="visually-hidden"> (opens in a new tab)</span></a>
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

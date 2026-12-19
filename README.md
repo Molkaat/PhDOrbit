@@ -5,6 +5,13 @@
 **Funded PhD and postdoctoral opportunities, currently focused on France and the Netherlands.**
 
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
+![Python](https://img.shields.io/badge/python-3.11-3776AB.svg?logo=python&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/automation-GitHub%20Actions-2088FF.svg?logo=githubactions&logoColor=white)
+![GitHub Pages](https://img.shields.io/badge/site-GitHub%20Pages-222222.svg?logo=github&logoColor=white)
+![Active listings](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fmolkaat.github.io%2FPhDOrbit%2Fopportunities.json&query=%24.counts.total&label=active%20listings&color=0f766e)
+![Last checked](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fmolkaat.github.io%2FPhDOrbit%2Fopportunities.json&query=%24.last_successful_check&label=last%20source%20check&color=0f766e)
+
+**[Browse the website](https://molkaat.github.io/PhDOrbit/)**
 
 Worldwide coverage is our long-term goal, not our current reach.
 
@@ -26,6 +33,31 @@ the institution before applying.
 **Active opportunities:** 34  
 **Latest successful vacancy-page check:** 2026-12-19
 <!-- END GENERATED STATUS -->
+
+## Engineering
+
+PhDOrbit is an automated data pipeline, not a hand-edited list. A private engine
+collects vacancies from official sources, checks each one against a written
+publication policy, and publishes only what passes. A scheduled workflow runs it
+daily and exports an allowlisted snapshot to this repository and the
+[website](https://molkaat.github.io/PhDOrbit/).
+
+```
+Official sources -> Discovery -> Extraction -> Normalization -> Validation
+   -> Duplicate check -> Maintenance -> Markdown and website data
+   -> Offline tests -> Allowlisted export -> GitHub Pages
+```
+
+- Collection respects robots.txt and crawl delays, and uses public pages only.
+- Records use a strict schema. Missing facts stay `unknown`, never guessed.
+- Failures fail closed: a failed source or test publishes nothing and keeps the
+  previous valid data.
+- An offline test suite gates every run. The live counts in the badges above come
+  from the published data.
+
+Read more: [architecture](docs/ARCHITECTURE.md),
+[engineering case study](docs/ENGINEERING.md) and the
+[website engineering page](https://molkaat.github.io/PhDOrbit/engineering.html).
 
 ## Browse opportunities
 
