@@ -10,7 +10,7 @@ body:
         Share the link to the official vacancy page. Nothing is published straight from this issue.
         A vacancy is added only if it comes from a supported source and passes the same automatic
         checks (official source, confirmed funding, deadline, scope) as every other listing.
-        Links to other sites are kept as source suggestions only.
+        Links to other sites are only noted as suggestions and are never fetched automatically.
   - type: input
     id: vacancy_url
     attributes:

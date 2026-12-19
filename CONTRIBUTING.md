@@ -17,8 +17,9 @@ The quickest way to help is the "Share an official vacancy URL" issue form: past
 the link to the institution's own vacancy page. Nothing is published straight from
 an issue. If the link belongs to a supported source, it is queued and published only
 if it passes the same automatic checks as every other listing (official source,
-confirmed funding, deadline, scope). Links to other sites are kept as suggestions
-for future sources. Use the "Submit an opportunity" template instead when you want
+confirmed funding, deadline, scope). Links to other sites are only noted as
+suggestions: they are never fetched, and a source is added only after its terms
+have been reviewed. Use the "Submit an opportunity" template instead when you want
 to supply the details yourself. Do not submit summer schools,
 conference travel grants, training courses, unfunded positions, self-funded
 programmes, or expired listings.

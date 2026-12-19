@@ -2,7 +2,7 @@
 
 ![PhDOrbit logo](assets/logo.svg)
 
-**Funded PhD and postdoctoral opportunities in AI, computer science, telecommunications and engineering across Europe.**
+**Funded PhD and postdoctoral opportunities in AI, computer science, telecommunications and engineering. Europe is the target scope.**
 
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 ![Python](https://img.shields.io/badge/python-3.11-3776AB.svg?logo=python&logoColor=white)
@@ -17,7 +17,7 @@
 
 PhDOrbit lists only positions with confirmed funding, taken from official
 institutional pages and refreshed every day. Coverage is still growing: it is
-limited to the sources named below.
+limited to the sources named below. See the current coverage under Project status.
 
 ## How we verify
 
@@ -33,6 +33,7 @@ the institution before applying.
 
 <!-- BEGIN GENERATED STATUS -->
 **Active opportunities:** 34  
+**Current coverage:** 2 countries (France, Netherlands); target scope: Europe  
 **Latest successful vacancy-page check:** 2026-12-19
 <!-- END GENERATED STATUS -->
 
