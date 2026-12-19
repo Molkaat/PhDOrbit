@@ -1,0 +1,1230 @@
+{
+  "schema_version": 1,
+  "last_successful_check": "2026-12-19",
+  "max_check_age_days": 14,
+  "counts": {
+    "total": 34,
+    "by_type": {
+      "phd": 12,
+      "masters_scholarship": 0,
+      "postdoc": 22,
+      "research_position": 0
+    },
+    "countries": 2
+  },
+  "opportunities": [
+    {
+      "id": "inria-2026-10708",
+      "title": "Post-Doctorant F/H Cryptanalyse quantique des schémas post-quantiques à base de réseaux euclidiens et codes correcteurs",
+      "institution": "Inria",
+      "country_code": "FR",
+      "country": "France",
+      "region": "Europe",
+      "type": "postdoc",
+      "research_areas": [
+        "Computer Science"
+      ],
+      "application_deadline": "2026-12-27",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "paid_position",
+        "salary_min": 2788.0,
+        "salary_max": null,
+        "currency": "EUR",
+        "payment_period": "unknown",
+        "gross_net": "gross",
+        "duration_months": 7,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [
+        "This position is likely to be situated in a restricted area (ZRR).",
+        "Access requires authorization from the unit director after a favourable Ministerial decision; an unfavourable decision cancels the appointment."
+      ],
+      "official_source_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10708",
+      "application_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10708/postuler",
+      "source_name": "inria",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "inria-2026-10755",
+      "title": "PhD Position F/M SynthUS: differentiable domain randomisation for robust ultrasound foundation models",
+      "institution": "Inria",
+      "country_code": "FR",
+      "country": "France",
+      "region": "Europe",
+      "type": "phd",
+      "research_areas": [
+        "Artificial Intelligence"
+      ],
+      "application_deadline": "2026-12-30",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "fully_funded",
+        "salary_min": 2300.0,
+        "salary_max": null,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "gross",
+        "duration_months": 36,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [
+        "This position is likely to be situated in a restricted area (ZRR).",
+        "Access requires authorization from the unit director after a favourable Ministerial decision; an unfavourable decision cancels the appointment."
+      ],
+      "official_source_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10755",
+      "application_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10755/postuler",
+      "source_name": "inria",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "inria-2026-10773",
+      "title": "Post-Doctorant F/H Cryptanalyse quantique de réseaux euclidiens",
+      "institution": "Inria",
+      "country_code": "FR",
+      "country": "France",
+      "region": "Europe",
+      "type": "postdoc",
+      "research_areas": [
+        "Computer Science",
+        "Cybersecurity"
+      ],
+      "application_deadline": "2026-12-30",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "paid_position",
+        "salary_min": 2927.0,
+        "salary_max": null,
+        "currency": "EUR",
+        "payment_period": "unknown",
+        "gross_net": "gross",
+        "duration_months": 12,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [
+        "This position is likely to be situated in a restricted area (ZRR).",
+        "Access requires authorization from the unit director after a favourable Ministerial decision; an unfavourable decision cancels the appointment."
+      ],
+      "official_source_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10773",
+      "application_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10773/postuler",
+      "source_name": "inria",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "inria-2025-08759",
+      "title": "Post-Doctoral Research Visit F/M Model placement in inference delivery networks",
+      "institution": "Inria",
+      "country_code": "FR",
+      "country": "France",
+      "region": "Europe",
+      "type": "postdoc",
+      "research_areas": [
+        "Artificial Intelligence",
+        "Computer Science",
+        "Telecommunications"
+      ],
+      "application_deadline": "2026-12-31",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "paid_position",
+        "salary_min": 2788.0,
+        "salary_max": null,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "gross",
+        "duration_months": 12,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [
+        "This position is likely to be situated in a restricted area (ZRR).",
+        "Access requires authorization from the unit director after a favourable Ministerial decision; an unfavourable decision cancels the appointment."
+      ],
+      "official_source_url": "https://jobs.inria.fr/public/classic/en/offres/2025-08759",
+      "application_url": "https://jobs.inria.fr/public/classic/en/offres/2025-08759/postuler",
+      "source_name": "inria",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "inria-2026-10370",
+      "title": "Post-Doctoral Research Visit F/M Characterization of motion anomalies in videos: Application to the detection of AI-generated videos",
+      "institution": "Inria",
+      "country_code": "FR",
+      "country": "France",
+      "region": "Europe",
+      "type": "postdoc",
+      "research_areas": [
+        "Artificial Intelligence"
+      ],
+      "application_deadline": "2026-12-31",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "paid_position",
+        "salary_min": 2788.0,
+        "salary_max": null,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "gross",
+        "duration_months": 12,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [
+        "This position is likely to be situated in a restricted area (ZRR).",
+        "Access requires authorization from the unit director after a favourable Ministerial decision; an unfavourable decision cancels the appointment."
+      ],
+      "official_source_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10370",
+      "application_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10370/postuler",
+      "source_name": "inria",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "inria-2026-10559",
+      "title": "Post-Doctoral Research Visit F/M Crowd dynamics data acquisition and processing for large-scale dataset construction",
+      "institution": "Inria",
+      "country_code": "FR",
+      "country": "France",
+      "region": "Europe",
+      "type": "postdoc",
+      "research_areas": [
+        "Data Science"
+      ],
+      "application_deadline": "2026-12-31",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "paid_position",
+        "salary_min": 2788.0,
+        "salary_max": null,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "gross",
+        "duration_months": 24,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [
+        "This position is likely to be situated in a restricted area (ZRR).",
+        "Access requires authorization from the unit director after a favourable Ministerial decision; an unfavourable decision cancels the appointment."
+      ],
+      "official_source_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10559",
+      "application_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10559/postuler",
+      "source_name": "inria",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "inria-2026-10560",
+      "title": "Post-Doctoral Research Visit F/M Learning crowd dynamics from real-world data",
+      "institution": "Inria",
+      "country_code": "FR",
+      "country": "France",
+      "region": "Europe",
+      "type": "postdoc",
+      "research_areas": [
+        "Artificial Intelligence",
+        "Data Science"
+      ],
+      "application_deadline": "2026-12-31",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "paid_position",
+        "salary_min": 2788.0,
+        "salary_max": null,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "gross",
+        "duration_months": 24,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [
+        "This position is likely to be situated in a restricted area (ZRR).",
+        "Access requires authorization from the unit director after a favourable Ministerial decision; an unfavourable decision cancels the appointment."
+      ],
+      "official_source_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10560",
+      "application_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10560/postuler",
+      "source_name": "inria",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "inria-2026-10584",
+      "title": "PhD Position F/M Making Caches Predictable: Bounded Lifetime Monitoring and Management for Real-Time Systems",
+      "institution": "Inria",
+      "country_code": "FR",
+      "country": "France",
+      "region": "Europe",
+      "type": "phd",
+      "research_areas": [
+        "Artificial Intelligence",
+        "Computer Science",
+        "Data Science",
+        "Robotics"
+      ],
+      "application_deadline": "2026-12-31",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "fully_funded",
+        "salary_min": 2300.0,
+        "salary_max": null,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "gross",
+        "duration_months": 36,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [
+        "This position is likely to be situated in a restricted area (ZRR).",
+        "Access requires authorization from the unit director after a favourable Ministerial decision; an unfavourable decision cancels the appointment."
+      ],
+      "official_source_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10584",
+      "application_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10584/postuler",
+      "source_name": "inria",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "inria-2026-10585",
+      "title": "PhD Position F/M Multi-Level Multi-Objective Design Space Exploration for Chiplet-Based Systems",
+      "institution": "Inria",
+      "country_code": "FR",
+      "country": "France",
+      "region": "Europe",
+      "type": "phd",
+      "research_areas": [
+        "Artificial Intelligence",
+        "Computer Science",
+        "Data Science"
+      ],
+      "application_deadline": "2026-12-31",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "fully_funded",
+        "salary_min": 2300.0,
+        "salary_max": null,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "gross",
+        "duration_months": 36,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [
+        "This position is likely to be situated in a restricted area (ZRR).",
+        "Access requires authorization from the unit director after a favourable Ministerial decision; an unfavourable decision cancels the appointment."
+      ],
+      "official_source_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10585",
+      "application_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10585/postuler",
+      "source_name": "inria",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "inria-2026-10635",
+      "title": "Post-Doctoral Research Visit F/M Reliability Assessment and Fault-Tolerance Methods for Cloud FPGA and PIM Accelerators",
+      "institution": "Inria",
+      "country_code": "FR",
+      "country": "France",
+      "region": "Europe",
+      "type": "postdoc",
+      "research_areas": [
+        "Electrical Engineering"
+      ],
+      "application_deadline": "2026-12-31",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "paid_position",
+        "salary_min": 2927.0,
+        "salary_max": null,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "gross",
+        "duration_months": 11,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [
+        "This position is likely to be situated in a restricted area (ZRR).",
+        "Access requires authorization from the unit director after a favourable Ministerial decision; an unfavourable decision cancels the appointment."
+      ],
+      "official_source_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10635",
+      "application_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10635/postuler",
+      "source_name": "inria",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "inria-2026-10672",
+      "title": "Post-Doctoral Research Visit F/M Euro-3C : data management across computing continuum",
+      "institution": "Inria",
+      "country_code": "FR",
+      "country": "France",
+      "region": "Europe",
+      "type": "postdoc",
+      "research_areas": [
+        "Computer Science",
+        "Telecommunications"
+      ],
+      "application_deadline": "2026-12-31",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "paid_position",
+        "salary_min": 2927.0,
+        "salary_max": null,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "unknown",
+        "duration_months": 12,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [
+        "This position is likely to be situated in a restricted area (ZRR).",
+        "Access requires authorization from the unit director after a favourable Ministerial decision; an unfavourable decision cancels the appointment."
+      ],
+      "official_source_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10672",
+      "application_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10672/postuler",
+      "source_name": "inria",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "inria-2026-10682",
+      "title": "PhD Position F/M Mean-field modeling of coupled single-cell–population dynamics with intercellular communication",
+      "institution": "Inria",
+      "country_code": "FR",
+      "country": "France",
+      "region": "Europe",
+      "type": "phd",
+      "research_areas": [
+        "Computer Science"
+      ],
+      "application_deadline": "2026-12-31",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "fully_funded",
+        "salary_min": 2300.0,
+        "salary_max": null,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "gross",
+        "duration_months": 36,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [
+        "This position is likely to be situated in a restricted area (ZRR).",
+        "Access requires authorization from the unit director after a favourable Ministerial decision; an unfavourable decision cancels the appointment."
+      ],
+      "official_source_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10682",
+      "application_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10682/postuler",
+      "source_name": "inria",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "inria-2026-10718",
+      "title": "Post-Doctoral Research Visit F/M Safe Planning for Markov Decision Processes via Shielding",
+      "institution": "Inria",
+      "country_code": "FR",
+      "country": "France",
+      "region": "Europe",
+      "type": "postdoc",
+      "research_areas": [
+        "Artificial Intelligence",
+        "Computer Science"
+      ],
+      "application_deadline": "2026-12-31",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "paid_position",
+        "salary_min": 2927.0,
+        "salary_max": null,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "gross",
+        "duration_months": 12,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [
+        "This position is likely to be situated in a restricted area (ZRR).",
+        "Access requires authorization from the unit director after a favourable Ministerial decision; an unfavourable decision cancels the appointment."
+      ],
+      "official_source_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10718",
+      "application_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10718/postuler",
+      "source_name": "inria",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "inria-2026-10825",
+      "title": "Post-Doctorant F/H • Ce que les plateformes montrent, ce que les gens lisent : l'exposition à l'information des utilisateurs français",
+      "institution": "Inria",
+      "country_code": "FR",
+      "country": "France",
+      "region": "Europe",
+      "type": "postdoc",
+      "research_areas": [
+        "Computer Science"
+      ],
+      "application_deadline": "2026-12-31",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "paid_position",
+        "salary_min": 2927.0,
+        "salary_max": null,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "gross",
+        "duration_months": 24,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [
+        "This position is likely to be situated in a restricted area (ZRR).",
+        "Access requires authorization from the unit director after a favourable Ministerial decision; an unfavourable decision cancels the appointment."
+      ],
+      "official_source_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10825",
+      "application_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10825/postuler",
+      "source_name": "inria",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "inria-2026-10826",
+      "title": "Post-Doctorant F/H Audit des risques du ciblage algorithmique, de la publicité aux chatbots IA",
+      "institution": "Inria",
+      "country_code": "FR",
+      "country": "France",
+      "region": "Europe",
+      "type": "postdoc",
+      "research_areas": [
+        "Computer Science"
+      ],
+      "application_deadline": "2026-12-31",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "paid_position",
+        "salary_min": 2927.0,
+        "salary_max": null,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "gross",
+        "duration_months": 24,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [
+        "This position is likely to be situated in a restricted area (ZRR).",
+        "Access requires authorization from the unit director after a favourable Ministerial decision; an unfavourable decision cancels the appointment."
+      ],
+      "official_source_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10826",
+      "application_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10826/postuler",
+      "source_name": "inria",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "inria-2026-10787",
+      "title": "PhD Position F/M Action Detection for improving autism diagnosis",
+      "institution": "Inria",
+      "country_code": "FR",
+      "country": "France",
+      "region": "Europe",
+      "type": "phd",
+      "research_areas": [
+        "Artificial Intelligence",
+        "Computer Science",
+        "Data Science"
+      ],
+      "application_deadline": "2027-01-04",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "fully_funded",
+        "salary_min": 2300.0,
+        "salary_max": null,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "gross",
+        "duration_months": 36,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [
+        "This position is likely to be situated in a restricted area (ZRR).",
+        "Access requires authorization from the unit director after a favourable Ministerial decision; an unfavourable decision cancels the appointment."
+      ],
+      "official_source_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10787",
+      "application_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10787/postuler",
+      "source_name": "inria",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "inria-2026-10788",
+      "title": "PhD Position F/M Semantic Communications for People Re-Identification based on Multiple Camera Flow Analysis",
+      "institution": "Inria",
+      "country_code": "FR",
+      "country": "France",
+      "region": "Europe",
+      "type": "phd",
+      "research_areas": [
+        "Artificial Intelligence",
+        "Computer Science",
+        "Telecommunications"
+      ],
+      "application_deadline": "2027-01-04",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "fully_funded",
+        "salary_min": 2300.0,
+        "salary_max": null,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "gross",
+        "duration_months": 36,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [
+        "This position is likely to be situated in a restricted area (ZRR).",
+        "Access requires authorization from the unit director after a favourable Ministerial decision; an unfavourable decision cancels the appointment."
+      ],
+      "official_source_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10788",
+      "application_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10788/postuler",
+      "source_name": "inria",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "inria-2026-10791",
+      "title": "PhD Position F/M Foundational models for understanding plant-insect interactions using video-monitoring tools.",
+      "institution": "Inria",
+      "country_code": "FR",
+      "country": "France",
+      "region": "Europe",
+      "type": "phd",
+      "research_areas": [
+        "Artificial Intelligence",
+        "Computer Science"
+      ],
+      "application_deadline": "2027-01-04",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "fully_funded",
+        "salary_min": 2300.0,
+        "salary_max": null,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "gross",
+        "duration_months": 36,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [
+        "This position is likely to be situated in a restricted area (ZRR).",
+        "Access requires authorization from the unit director after a favourable Ministerial decision; an unfavourable decision cancels the appointment."
+      ],
+      "official_source_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10791",
+      "application_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10791/postuler",
+      "source_name": "inria",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "inria-2026-10793",
+      "title": "Post-Doctoral Research Visit F/M Construction, enhancement and exploitation of a Knowledge graph for natural pests regulation in agronomy",
+      "institution": "Inria",
+      "country_code": "FR",
+      "country": "France",
+      "region": "Europe",
+      "type": "postdoc",
+      "research_areas": [
+        "Computer Science",
+        "Data Visualization"
+      ],
+      "application_deadline": "2027-01-04",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "paid_position",
+        "salary_min": 2927.0,
+        "salary_max": null,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "gross",
+        "duration_months": 12,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [
+        "This position is likely to be situated in a restricted area (ZRR).",
+        "Access requires authorization from the unit director after a favourable Ministerial decision; an unfavourable decision cancels the appointment."
+      ],
+      "official_source_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10793",
+      "application_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10793/postuler",
+      "source_name": "inria",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "inria-2026-10798",
+      "title": "Post-Doctoral Research Visit F/M Postdoctoral Researcher in Neuro-Symbolic Explainability of Graph Neural Networks",
+      "institution": "Inria",
+      "country_code": "FR",
+      "country": "France",
+      "region": "Europe",
+      "type": "postdoc",
+      "research_areas": [
+        "Artificial Intelligence"
+      ],
+      "application_deadline": "2027-01-06",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "paid_position",
+        "salary_min": null,
+        "salary_max": null,
+        "currency": null,
+        "payment_period": "unknown",
+        "gross_net": "unknown",
+        "duration_months": 12,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [
+        "This position is likely to be situated in a restricted area (ZRR).",
+        "Access requires authorization from the unit director after a favourable Ministerial decision; an unfavourable decision cancels the appointment."
+      ],
+      "official_source_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10798",
+      "application_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10798/postuler",
+      "source_name": "inria",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "inria-2026-10786",
+      "title": "Post-Doctoral Research Visit F/M Postdoctoral Researcher (M/F) – Online Adaptation for a Safe Hybrid RL-MPC Control System Applied to the Manipulation of Deformable Objects",
+      "institution": "Inria",
+      "country_code": "FR",
+      "country": "France",
+      "region": "Europe",
+      "type": "postdoc",
+      "research_areas": [
+        "Artificial Intelligence",
+        "Robotics"
+      ],
+      "application_deadline": "2027-01-15",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "paid_position",
+        "salary_min": 2927.0,
+        "salary_max": null,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "gross",
+        "duration_months": 12,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [
+        "This position is likely to be situated in a restricted area (ZRR).",
+        "Access requires authorization from the unit director after a favourable Ministerial decision; an unfavourable decision cancels the appointment."
+      ],
+      "official_source_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10786",
+      "application_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10786/postuler",
+      "source_name": "inria",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "inria-2026-10811",
+      "title": "Post-Doctorant F/H Evaluation d'un dispositif médical numérique par extrapolation de précédentes études",
+      "institution": "Inria",
+      "country_code": "FR",
+      "country": "France",
+      "region": "Europe",
+      "type": "postdoc",
+      "research_areas": [
+        "Computer Science"
+      ],
+      "application_deadline": "2027-01-17",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "paid_position",
+        "salary_min": 2927.0,
+        "salary_max": null,
+        "currency": "EUR",
+        "payment_period": "unknown",
+        "gross_net": "gross",
+        "duration_months": 24,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [
+        "This position is likely to be situated in a restricted area (ZRR).",
+        "Access requires authorization from the unit director after a favourable Ministerial decision; an unfavourable decision cancels the appointment."
+      ],
+      "official_source_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10811",
+      "application_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10811/postuler",
+      "source_name": "inria",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "inria-2026-10843",
+      "title": "Post-Doctoral Research Visit F/M Postdoc: Fast glacial landscape evolution model",
+      "institution": "Inria",
+      "country_code": "FR",
+      "country": "France",
+      "region": "Europe",
+      "type": "postdoc",
+      "research_areas": [
+        "Artificial Intelligence",
+        "Computer Science",
+        "Data Visualization"
+      ],
+      "application_deadline": "2027-01-17",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "paid_position",
+        "salary_min": 2927.0,
+        "salary_max": null,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "gross",
+        "duration_months": 12,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [
+        "This position is likely to be situated in a restricted area (ZRR).",
+        "Access requires authorization from the unit director after a favourable Ministerial decision; an unfavourable decision cancels the appointment."
+      ],
+      "official_source_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10843",
+      "application_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10843/postuler",
+      "source_name": "inria",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "inria-2026-10844",
+      "title": "Post-Doctoral Research Visit F/M Postdoc: Self-learning neural solvers for the fast simulation of natural flows",
+      "institution": "Inria",
+      "country_code": "FR",
+      "country": "France",
+      "region": "Europe",
+      "type": "postdoc",
+      "research_areas": [
+        "Artificial Intelligence"
+      ],
+      "application_deadline": "2027-01-17",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "paid_position",
+        "salary_min": 2927.0,
+        "salary_max": null,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "gross",
+        "duration_months": 12,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [
+        "This position is likely to be situated in a restricted area (ZRR).",
+        "Access requires authorization from the unit director after a favourable Ministerial decision; an unfavourable decision cancels the appointment."
+      ],
+      "official_source_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10844",
+      "application_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10844/postuler",
+      "source_name": "inria",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "inria-2026-10752",
+      "title": "PhD Position F/M Synthetic Network Traffic Generation for Intrusion Detection Evaluation",
+      "institution": "Inria",
+      "country_code": "FR",
+      "country": "France",
+      "region": "Europe",
+      "type": "phd",
+      "research_areas": [
+        "Artificial Intelligence",
+        "Computer Science",
+        "Cybersecurity"
+      ],
+      "application_deadline": "2027-01-26",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "fully_funded",
+        "salary_min": 2300.0,
+        "salary_max": null,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "gross",
+        "duration_months": 36,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [
+        "This position is likely to be situated in a restricted area (ZRR).",
+        "Access requires authorization from the unit director after a favourable Ministerial decision; an unfavourable decision cancels the appointment."
+      ],
+      "official_source_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10752",
+      "application_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10752/postuler",
+      "source_name": "inria",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "academictransfer-366671",
+      "title": "PhD Position on Self-healing, energy-aware non-terrestrial networks for 6G",
+      "institution": "University of Twente (UT)",
+      "country_code": "NL",
+      "country": "Netherlands",
+      "region": "Europe",
+      "type": "phd",
+      "research_areas": [],
+      "application_deadline": "2027-01-30",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "fully_funded",
+        "salary_min": 3204.0,
+        "salary_max": 4051.0,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "unknown",
+        "duration_months": null,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [],
+      "official_source_url": "https://www.academictransfer.com/en/jobs/366671/phd-position-on-self-healing-energy-aware-non-terrestrial-networks-for-6g/",
+      "application_url": "https://www.academictransfer.com/en/jobs/366671/phd-position-on-self-healing-energy-aware-non-terrestrial-networks-for-6g/apply/",
+      "source_name": "academictransfer",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "inria-2026-10557",
+      "title": "Post-Doctoral Research Visit F/M Universality for Deriving Low-Complexity INR for Visual Compression Models",
+      "institution": "Inria",
+      "country_code": "FR",
+      "country": "France",
+      "region": "Europe",
+      "type": "postdoc",
+      "research_areas": [
+        "Artificial Intelligence"
+      ],
+      "application_deadline": "2027-01-31",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "paid_position",
+        "salary_min": 2788.0,
+        "salary_max": null,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "gross",
+        "duration_months": 12,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [
+        "This position is likely to be situated in a restricted area (ZRR).",
+        "Access requires authorization from the unit director after a favourable Ministerial decision; an unfavourable decision cancels the appointment."
+      ],
+      "official_source_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10557",
+      "application_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10557/postuler",
+      "source_name": "inria",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "inria-2026-10792",
+      "title": "Post-Doctoral Research Visit F/M | Particle Picking and Identification in 2D Cryo-Electron Microscopy Images |",
+      "institution": "Inria",
+      "country_code": "FR",
+      "country": "France",
+      "region": "Europe",
+      "type": "postdoc",
+      "research_areas": [
+        "Artificial Intelligence",
+        "Computer Science",
+        "Data Science"
+      ],
+      "application_deadline": "2027-02-03",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "paid_position",
+        "salary_min": 2927.0,
+        "salary_max": null,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "gross",
+        "duration_months": 12,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [
+        "This position is likely to be situated in a restricted area (ZRR).",
+        "Access requires authorization from the unit director after a favourable Ministerial decision; an unfavourable decision cancels the appointment."
+      ],
+      "official_source_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10792",
+      "application_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10792/postuler",
+      "source_name": "inria",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "inria-2026-10243",
+      "title": "Post-Doctoral Research Visit F/M Postdoctoral position in Quantum Information Theory",
+      "institution": "Inria",
+      "country_code": "FR",
+      "country": "France",
+      "region": "Europe",
+      "type": "postdoc",
+      "research_areas": [
+        "Computer Science",
+        "Cybersecurity"
+      ],
+      "application_deadline": "2027-02-28",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "paid_position",
+        "salary_min": null,
+        "salary_max": null,
+        "currency": null,
+        "payment_period": "unknown",
+        "gross_net": "unknown",
+        "duration_months": 24,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [
+        "This position is likely to be situated in a restricted area (ZRR).",
+        "Access requires authorization from the unit director after a favourable Ministerial decision; an unfavourable decision cancels the appointment."
+      ],
+      "official_source_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10243",
+      "application_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10243/postuler",
+      "source_name": "inria",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "inria-2026-10267",
+      "title": "Post-Doctoral Research Visit F/M Postdoc on Formal Models and Techniques for Self-Adaptation in Cloud Computing Systems",
+      "institution": "Inria",
+      "country_code": "FR",
+      "country": "France",
+      "region": "Europe",
+      "type": "postdoc",
+      "research_areas": [
+        "Computer Science"
+      ],
+      "application_deadline": "2027-02-28",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "paid_position",
+        "salary_min": null,
+        "salary_max": null,
+        "currency": null,
+        "payment_period": "unknown",
+        "gross_net": "unknown",
+        "duration_months": 12,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [
+        "This position is likely to be situated in a restricted area (ZRR).",
+        "Access requires authorization from the unit director after a favourable Ministerial decision; an unfavourable decision cancels the appointment."
+      ],
+      "official_source_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10267",
+      "application_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10267/postuler",
+      "source_name": "inria",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "inria-2026-10766",
+      "title": "PhD Position F/M AI Agents and Privacy — Planning and Decision-Making with a Minimum of Personal Data",
+      "institution": "Inria",
+      "country_code": "FR",
+      "country": "France",
+      "region": "Europe",
+      "type": "phd",
+      "research_areas": [
+        "Artificial Intelligence"
+      ],
+      "application_deadline": "2027-02-28",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "fully_funded",
+        "salary_min": 2300.0,
+        "salary_max": null,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "gross",
+        "duration_months": 36,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [
+        "This position is likely to be situated in a restricted area (ZRR).",
+        "Access requires authorization from the unit director after a favourable Ministerial decision; an unfavourable decision cancels the appointment."
+      ],
+      "official_source_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10766",
+      "application_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10766/postuler",
+      "source_name": "inria",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "inria-2026-10546",
+      "title": "Post-Doctoral Research Visit F/M Generalisable early classification of bovine embryo morphokinetic profiles from time-lapse videomicroscopy",
+      "institution": "Inria",
+      "country_code": "FR",
+      "country": "France",
+      "region": "Europe",
+      "type": "postdoc",
+      "research_areas": [
+        "Artificial Intelligence",
+        "Computer Science"
+      ],
+      "application_deadline": "2027-03-31",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "paid_position",
+        "salary_min": 2788.0,
+        "salary_max": null,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "gross",
+        "duration_months": 24,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [
+        "This position is likely to be situated in a restricted area (ZRR).",
+        "Access requires authorization from the unit director after a favourable Ministerial decision; an unfavourable decision cancels the appointment."
+      ],
+      "official_source_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10546",
+      "application_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10546/postuler",
+      "source_name": "inria",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "inria-2026-10501",
+      "title": "PhD Position F/M Visualization of the Plausibility and Bias for Data Resources used in a Geographic Digital Twin",
+      "institution": "Inria",
+      "country_code": "FR",
+      "country": "France",
+      "region": "Europe",
+      "type": "phd",
+      "research_areas": [
+        "Artificial Intelligence",
+        "Data Visualization"
+      ],
+      "application_deadline": "2027-04-30",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "fully_funded",
+        "salary_min": 2300.0,
+        "salary_max": null,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "gross",
+        "duration_months": 36,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [
+        "This position is likely to be situated in a restricted area (ZRR).",
+        "Access requires authorization from the unit director after a favourable Ministerial decision; an unfavourable decision cancels the appointment."
+      ],
+      "official_source_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10501",
+      "application_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10501/postuler",
+      "source_name": "inria",
+      "date_first_discovered": "2026-12-19",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "automatically_validated"
+    },
+    {
+      "id": "inria-2026-10743",
+      "title": "PhD Position F/M Crossing the Dimensional Divide—Transitional Visualizations of Molecules",
+      "institution": "Inria",
+      "country_code": "FR",
+      "country": "France",
+      "region": "Europe",
+      "type": "phd",
+      "research_areas": [
+        "Data Visualization",
+        "Human-Computer Interaction"
+      ],
+      "application_deadline": "2027-04-30",
+      "deadline_type": "fixed",
+      "funding": {
+        "status": "fully_funded",
+        "salary_min": 2300.0,
+        "salary_max": null,
+        "currency": "EUR",
+        "payment_period": "monthly",
+        "gross_net": "gross",
+        "duration_months": 36,
+        "tuition_coverage": "unknown"
+      },
+      "international_eligibility": "unknown",
+      "eligibility_restrictions": [
+        "This position is likely to be situated in a restricted area (ZRR).",
+        "Access requires authorization from the unit director after a favourable Ministerial decision; an unfavourable decision cancels the appointment."
+      ],
+      "official_source_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10743",
+      "application_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10743/postuler",
+      "source_name": "inria",
+      "date_first_discovered": "2026-12-01",
+      "date_last_checked": "2026-12-19",
+      "verification_status": "verified"
+    }
+  ]
+}

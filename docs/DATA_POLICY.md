@@ -17,6 +17,15 @@ information remains subject to the applicable source terms.
 - Official source and application URLs
 - Validation status
 
+## Website data
+
+The website at https://molkaat.github.io/PhDOrbit/ reads `docs/opportunities.json`.
+It is generated from the same publication-ready records as the README tables and
+contains only the public facts listed above, plus the validation status and the
+date of the last successful official-page check. Source evidence, reviewer
+details, internal identifiers and collection state are not included. Saved
+opportunities on the website are stored only in your own browser.
+
 ## What is not published
 
 The public repository does not publish vacancy descriptions, private candidate

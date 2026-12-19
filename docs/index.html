@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#102a43">
+  <title>PhDOrbit: funded PhD, postdoc and research opportunities</title>
+  <meta name="description" content="A free, automatically updated index of funded PhD positions, postdoctoral roles and paid research positions, taken from approved official sources.">
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="./" aria-label="PhDOrbit home">
+        <img src="logo.svg" width="32" height="32" alt="">
+        <span>PhDOrbit</span>
+      </a>
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="visually-hidden">Menu</span>
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <a href="#explore" id="nav-explore">Explore opportunities</a>
+        <a href="#explore" id="nav-saved">Saved opportunities <span class="count-pill" id="saved-count" aria-label="saved count">0</span></a>
+        <a href="#about">About</a>
+        <a href="#contribute">Contribute</a>
+        <a href="https://github.com/Molkaat/PhDOrbit" target="_blank" rel="noopener noreferrer">GitHub<span class="visually-hidden"> (opens in a new tab)</span></a>
+        <a class="button button-primary" href="https://github.com/Molkaat/PhDOrbit/issues/new/choose" target="_blank" rel="noopener noreferrer">Submit an opportunity<span class="visually-hidden"> (opens in a new tab)</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="intro" aria-labelledby="page-title">
+      <div class="container">
+        <h1 id="page-title">Find your next research opportunity.</h1>
+        <p class="lead">PhDOrbit indexes funded PhD positions, postdoctoral roles and paid research positions from approved official sources. It is updated automatically every day.</p>
+        <form class="search" id="search-form" role="search" autocomplete="off">
+          <label class="visually-hidden" for="q">Search by topic, institution, country or keyword</label>
+          <svg class="search-icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m16 16 4.5 4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <input id="q" name="q" type="search" placeholder="Search topics, institutions, countries or keywords" enterkeyhint="search" spellcheck="false">
+          <button class="button button-primary" type="submit">Search</button>
+        </form>
+        <p class="coverage" id="coverage" aria-live="polite"></p>
+        <dl class="stats" id="stats" aria-label="Current dataset"></dl>
+      </div>
+    </section>
+
+    <div class="container">
+      <div class="banner banner-warn" id="data-banner" role="status" hidden></div>
+    </div>
+
+    <section class="browser container" id="explore" aria-label="Opportunities">
+      <aside class="filters" id="filters" aria-label="Filters">
+        <div class="filters-head">
+          <h2>Filters</h2>
+          <button class="link-button" type="button" id="reset-filters">Reset filters</button>
+        </div>
+        <form id="filter-form"></form>
+      </aside>
+
+      <div class="results">
+        <div class="toolbar">
+          <div class="view-switch" role="group" aria-label="Show">
+            <button type="button" id="view-all" aria-pressed="true">All</button>
+            <button type="button" id="view-saved" aria-pressed="false">Saved</button>
+          </div>
+          <button class="button button-quiet filters-toggle" type="button" id="filters-toggle" aria-expanded="false" aria-controls="filters">
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M4 7h16M7 12h10M10 17h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            <span id="filters-toggle-label">Filters</span>
+          </button>
+          <p class="result-count" id="result-count" role="status" aria-live="polite"></p>
+          <div class="sort">
+            <label for="sort">Sort by</label>
+            <select id="sort" name="sort">
+              <option value="recent">Most recently discovered</option>
+              <option value="deadline">Approaching deadline</option>
+              <option value="institution">Institution</option>
+              <option value="relevance">Relevance to search</option>
+            </select>
+          </div>
+        </div>
+
+        <p class="state-message" id="loading">Loading opportunities…</p>
+        <div class="state-message state-error" id="load-error" role="alert" hidden>
+          <h2>Opportunities could not be loaded</h2>
+          <p id="load-error-text">The data file could not be loaded. Please try again, or browse the list on GitHub.</p>
+          <p>
+            <button class="button button-primary" type="button" id="retry">Try again</button>
+            <a class="button button-quiet" href="https://github.com/Molkaat/PhDOrbit#readme" target="_blank" rel="noopener noreferrer">Open the GitHub list<span class="visually-hidden"> (opens in a new tab)</span></a>
+          </p>
+        </div>
+        <ol class="cards" id="results" hidden></ol>
+        <div class="state-message" id="empty" hidden>
+          <h2 id="empty-title"></h2>
+          <p id="empty-text"></p>
+          <p><button class="button button-quiet" type="button" id="empty-reset">Reset filters</button></p>
+        </div>
+        <p class="more"><button class="button button-quiet" type="button" id="show-more" hidden>Show more results</button></p>
+      </div>
+    </section>
+
+    <noscript>
+      <div class="container"><p class="banner banner-warn">PhDOrbit needs JavaScript to search and filter. You can read the full list on <a href="https://github.com/Molkaat/PhDOrbit#readme">GitHub</a>.</p></div>
+    </noscript>
+
+    <section class="info" id="validation" aria-labelledby="validation-title">
+      <div class="container narrow">
+        <h2 id="validation-title">How PhDOrbit validates opportunities</h2>
+        <ul class="checklist">
+          <li>Listings come only from approved official sources, using adapters that respect each site's access rules.</li>
+          <li>Funding or paid employment must be confirmed on the official page. Missing details are never guessed.</li>
+          <li>The application deadline must be a fixed date that has not passed, or explicitly rolling.</li>
+          <li>Duplicate listings are detected and skipped.</li>
+          <li>The whole pipeline runs automatically every day. A listing stays public only if its official page was checked successfully within the last 14 days.</li>
+          <li>No AI generates or fills in vacancy facts.</li>
+        </ul>
+        <p class="callout"><strong>Automatic validation is not individual human review.</strong> Listings marked “Automatically validated” passed these rules without a person reading each one. Always confirm funding, eligibility and deadlines on the institution's website before you apply.</p>
+      </div>
+    </section>
+
+    <section class="info" id="about" aria-labelledby="about-title">
+      <div class="container narrow">
+        <h2 id="about-title">About</h2>
+        <p>PhDOrbit is a free, open project. It does not use accounts, tracking or paid services. Saved opportunities stay in your own browser.</p>
+        <p id="about-coverage">Coverage is limited to the sources listed in the footer. Worldwide coverage is the goal, not the current reach.</p>
+      </div>
+    </section>
+
+    <section class="info" id="contribute" aria-labelledby="contribute-title">
+      <div class="container narrow">
+        <h2 id="contribute-title">Contribute</h2>
+        <p>Suggestions and corrections arrive as public GitHub issues. They are not published automatically.</p>
+        <ul class="link-list">
+          <li><a href="https://github.com/Molkaat/PhDOrbit/issues/new/choose" target="_blank" rel="noopener noreferrer">Submit an opportunity<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+          <li><a href="https://github.com/Molkaat/PhDOrbit/issues/new" target="_blank" rel="noopener noreferrer">Report an incorrect or closed opportunity<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+          <li><a href="https://github.com/Molkaat/PhDOrbit" target="_blank" rel="noopener noreferrer">View the GitHub repository<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+          <li><a href="https://github.com/Molkaat/PhDOrbit/blob/main/docs/DATA_POLICY.md" target="_blank" rel="noopener noreferrer">Public data policy<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+          <li><a href="https://github.com/Molkaat/PhDOrbit/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer">Contribution guidelines<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p id="attribution">Listings are summarised from official institutional vacancy pages. Each card links to the official application page.</p>
+      <p>Details can change or close without notice. Confirm funding, eligibility and deadlines on the institution's official website before applying. PhDOrbit is not affiliated with the institutions listed.</p>
+      <p class="footer-links">
+        <a href="https://github.com/Molkaat/PhDOrbit" target="_blank" rel="noopener noreferrer">GitHub<span class="visually-hidden"> (opens in a new tab)</span></a>
+        <a href="https://github.com/Molkaat/PhDOrbit/blob/main/docs/DATA_POLICY.md" target="_blank" rel="noopener noreferrer">Data policy<span class="visually-hidden"> (opens in a new tab)</span></a>
+        <a href="https://github.com/Molkaat/PhDOrbit/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">MIT license<span class="visually-hidden"> (opens in a new tab)</span></a>
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
