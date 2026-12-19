@@ -8,7 +8,14 @@
   <meta name="color-scheme" content="light">
   <meta name="theme-color" content="#102a43">
   <title>Engineering: how PhDOrbit works</title>
-  <meta name="description" content="How PhDOrbit collects, validates and publishes funded research positions: architecture, data pipeline, technology choices, reliability and security.">
+  <meta name="description" content="How PhDOrbit collects, validates and publishes funded PhD and postdoc positions across Europe: architecture, data pipeline, technology choices, reliability and security.">
+  <link rel="canonical" href="https://molkaat.github.io/PhDOrbit/engineering.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="PhDOrbit">
+  <meta property="og:title" content="Engineering: how PhDOrbit works">
+  <meta property="og:url" content="https://molkaat.github.io/PhDOrbit/engineering.html">
+  <meta property="og:image" content="https://molkaat.github.io/PhDOrbit/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -102,7 +109,7 @@
       <div class="container narrow">
         <h2 id="reliability-title">Testing, reliability and automation</h2>
         <ul class="plain-list">
-          <li>An offline test suite of 81 tests (as of 2026-12-19) runs in about a second and gates every daily run. It covers the schema, the publication policy, source adapters against saved real pages, duplicate matching, failure handling and the public exporter.</li>
+          <li>An offline test suite of 97 tests (as of 2026-12-19) runs in about a second and gates every daily run. It covers the schema, the publication policy, source adapters against saved real pages, duplicate matching, failure handling and the public exporter.</li>
           <li>Each pipeline step reports its own outcome. Committing data and publishing require every gating step to succeed.</li>
           <li>Runs are serialized, so two executions cannot publish at once.</li>
           <li>Vacancy text and links are treated as untrusted. The site inserts text, not HTML, and allows only HTTPS links.</li>

@@ -204,8 +204,8 @@ longer be confirmed leave the listings instead of lingering.
 
 ## Automated testing
 
-The suite is offline and deterministic. As of 2026-12-19 it has **81 tests in
-five modules** and runs in about one second. It covers:
+The suite is offline and deterministic. As of 2026-12-19 it has **97 tests in
+six modules** and runs in about one second. It covers:
 
 - the canonical schema and the publication policy (funding, deadline, freshness,
   scope, eligibility, HTTPS links),
@@ -255,7 +255,7 @@ As of 2026-12-19:
 | Countries | 2 |
 | Enabled sources | 3, of which 2 currently contribute published listings |
 | Candidates processed so far | 86 staged, 13 archived as closed or expired |
-| Offline tests | 81 |
+| Offline tests | 97 |
 | Freshness rule | Every published listing checked within 14 days |
 | Operating cost | No servers, database or paid services |
 

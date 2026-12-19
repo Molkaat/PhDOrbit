@@ -7,8 +7,23 @@
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="color-scheme" content="light">
   <meta name="theme-color" content="#102a43">
-  <title>PhDOrbit: funded PhD, postdoc and research opportunities</title>
-  <meta name="description" content="A free, automatically updated index of funded PhD positions, postdoctoral roles and paid research positions, taken from approved official sources.">
+  <title>PhDOrbit: funded PhD and postdoc positions in AI, computer science, telecom and engineering</title>
+  <meta name="description" content="A free, automatically updated index of funded PhD and postdoctoral positions in AI, computer science, telecommunications and engineering across Europe, taken from official institutional pages.">
+  <link rel="canonical" href="https://molkaat.github.io/PhDOrbit/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="PhDOrbit">
+  <meta property="og:title" content="PhDOrbit: funded PhD and postdoc positions in Europe">
+  <meta property="og:description" content="Funded PhD and postdoctoral opportunities in AI, computer science, telecommunications and engineering across Europe. Free, automatically updated, from official sources.">
+  <meta property="og:url" content="https://molkaat.github.io/PhDOrbit/">
+  <meta property="og:image" content="https://molkaat.github.io/PhDOrbit/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="PhDOrbit: funded PhD and postdoctoral opportunities in AI, computer science, telecommunications and engineering across Europe">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="PhDOrbit: funded PhD and postdoc positions in Europe">
+  <meta name="twitter:description" content="Funded PhD and postdoctoral opportunities in AI, computer science, telecommunications and engineering across Europe.">
+  <meta name="twitter:image" content="https://molkaat.github.io/PhDOrbit/og-image.png">
+  <link rel="alternate" type="application/rss+xml" title="PhDOrbit new opportunities" href="feed.xml">
   <link rel="icon" href="logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
   <script src="app.js" defer></script>
@@ -32,7 +47,7 @@
         <a href="#about">About</a>
         <a href="#contribute">Contribute</a>
         <a class="button button-quiet" href="https://github.com/Molkaat/PhDOrbit" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="m12 3.5 2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.9l-5.2 2.8 1-5.9-4.3-4.1 5.9-.8z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>Star on GitHub<span class="visually-hidden"> (opens in a new tab)</span></a>
-        <a class="button button-primary" href="https://github.com/Molkaat/PhDOrbit/issues/new/choose" target="_blank" rel="noopener noreferrer">Submit an opportunity<span class="visually-hidden"> (opens in a new tab)</span></a>
+        <a class="button button-primary" href="https://github.com/Molkaat/PhDOrbit/issues/new?template=vacancy-url.yml" target="_blank" rel="noopener noreferrer">Share a vacancy<span class="visually-hidden"> (opens in a new tab)</span></a>
       </nav>
     </div>
   </header>
@@ -40,8 +55,8 @@
   <main id="main">
     <section class="intro" aria-labelledby="page-title">
       <div class="container">
-        <h1 id="page-title">Find your next funded PhD or research position.</h1>
-        <p class="lead">PhDOrbit indexes funded PhD positions, postdoctoral roles and paid research positions from approved official sources. It is updated automatically every day.</p>
+        <h1 id="page-title">Funded PhD and postdoc positions in AI, computer science, telecom and engineering.</h1>
+        <p class="lead">PhDOrbit indexes funded PhD and postdoctoral positions across Europe from official institutional pages. It is updated automatically every day.</p>
         <form class="search" id="search-form" role="search" autocomplete="off">
           <label class="visually-hidden" for="q">Search by topic, institution, country or keyword</label>
           <svg class="search-icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m16 16 4.5 4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
@@ -130,16 +145,19 @@
       <div class="container narrow">
         <h2 id="about-title">About</h2>
         <p>PhDOrbit is a free, open project. It does not use accounts, tracking or paid services. Saved opportunities stay in your own browser.</p>
-        <p id="about-coverage">Coverage is limited to the sources listed in the footer. Worldwide coverage is the goal, not the current reach.</p>
+        <p>PhDOrbit focuses on funded PhD and postdoctoral positions in AI, computer science, telecommunications and engineering across Europe.</p>
+        <p id="about-coverage">Coverage is still growing and is limited to the sources named on this page.</p>
       </div>
     </section>
 
     <section class="info" id="contribute" aria-labelledby="contribute-title">
       <div class="container narrow">
         <h2 id="contribute-title">Contribute</h2>
-        <p>Suggestions and corrections arrive as public GitHub issues. They are not published automatically.</p>
+        <p>Found a position we are missing? Share its official vacancy page as a public GitHub issue. Nothing is published straight from an issue: a vacancy appears only after it passes the same automatic checks as every other listing.</p>
         <ul class="link-list">
-          <li><a href="https://github.com/Molkaat/PhDOrbit/issues/new/choose" target="_blank" rel="noopener noreferrer">Submit an opportunity<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+          <li><a href="https://github.com/Molkaat/PhDOrbit/issues/new?template=vacancy-url.yml" target="_blank" rel="noopener noreferrer">Share an official vacancy URL<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+          <li><a href="https://github.com/Molkaat/PhDOrbit/issues/new/choose" target="_blank" rel="noopener noreferrer">Submit an opportunity with details<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+          <li><a href="feed.xml">RSS feed of new opportunities</a></li>
           <li><a href="https://github.com/Molkaat/PhDOrbit/issues/new" target="_blank" rel="noopener noreferrer">Report an incorrect or closed opportunity<span class="visually-hidden"> (opens in a new tab)</span></a></li>
           <li><a href="https://github.com/Molkaat/PhDOrbit" target="_blank" rel="noopener noreferrer">View the GitHub repository<span class="visually-hidden"> (opens in a new tab)</span></a></li>
           <li><a href="https://github.com/Molkaat/PhDOrbit/blob/main/docs/DATA_POLICY.md" target="_blank" rel="noopener noreferrer">Public data policy<span class="visually-hidden"> (opens in a new tab)</span></a></li>

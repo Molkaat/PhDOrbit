@@ -2,7 +2,7 @@
 
 ![PhDOrbit logo](assets/logo.svg)
 
-**Funded PhD and postdoctoral opportunities, currently focused on France and the Netherlands.**
+**Funded PhD and postdoctoral opportunities in AI, computer science, telecommunications and engineering across Europe.**
 
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 ![Python](https://img.shields.io/badge/python-3.11-3776AB.svg?logo=python&logoColor=white)
@@ -11,11 +11,13 @@
 ![Active listings](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fmolkaat.github.io%2FPhDOrbit%2Fopportunities.json&query=%24.counts.total&label=active%20listings&color=0f766e)
 ![Last checked](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fmolkaat.github.io%2FPhDOrbit%2Fopportunities.json&query=%24.last_successful_check&label=last%20source%20check&color=0f766e)
 
-**[Browse the website](https://molkaat.github.io/PhDOrbit/)**
+**[Browse the website](https://molkaat.github.io/PhDOrbit/)** |
+[RSS feed of new opportunities](https://molkaat.github.io/PhDOrbit/feed.xml) |
+**[Share an official vacancy URL](https://github.com/Molkaat/PhDOrbit/issues/new?template=vacancy-url.yml)**
 
-Worldwide coverage is our long-term goal, not our current reach.
-
-**[Submit an opportunity](https://github.com/Molkaat/PhDOrbit/issues/new?template=opportunity.yml)**
+PhDOrbit lists only positions with confirmed funding, taken from official
+institutional pages and refreshed every day. Coverage is still growing: it is
+limited to the sources named below.
 
 ## How we verify
 
@@ -144,14 +146,19 @@ See [source access notes](docs/DATA_POLICY.md) for what is enabled and why.
 
 ## Planned functionality
 
-Additional official sources can be added after their access terms and collection
-mechanisms are verified. No AI or LLM-based extraction is used; automatic
-validation does not mean a person has reviewed the listing.
+Additional European sources can be added after their access terms and collection
+mechanisms are verified. A source is only enabled when its terms allow it. No AI
+or LLM-based extraction is used; automatic validation does not mean a person has
+reviewed the listing.
 
 ## Contribute
 
-Read [CONTRIBUTING.md](CONTRIBUTING.md) to add a source or review a candidate.
-Listings can change or close without notice; always confirm details with the
-institution before applying.
+Know of a funded position we are missing? Use the
+[vacancy URL form](https://github.com/Molkaat/PhDOrbit/issues/new?template=vacancy-url.yml)
+to share its official page. Nothing is published straight from an issue: a
+vacancy appears only after it passes the same automatic checks as every other
+listing. Read [CONTRIBUTING.md](CONTRIBUTING.md) for the details. Listings can
+change or close without notice; always confirm details with the institution
+before applying.
 
 ⭐ Star this repository to support the project.

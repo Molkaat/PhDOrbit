@@ -1,0 +1,43 @@
+name: Share an official vacancy URL
+description: Point us to a funded PhD or postdoc vacancy on an official institutional page
+title: "[Vacancy URL]: "
+labels:
+  - vacancy-url
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Share the link to the official vacancy page. Nothing is published straight from this issue.
+        A vacancy is added only if it comes from a supported source and passes the same automatic
+        checks (official source, confirmed funding, deadline, scope) as every other listing.
+        Links to other sites are kept as source suggestions only.
+  - type: input
+    id: vacancy_url
+    attributes:
+      label: Official vacancy URL
+      description: One HTTPS link to the institution's own page for this position.
+      placeholder: https://...
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Position type (optional)
+      options:
+        - PhD
+        - Postdoc
+        - Not sure
+  - type: textarea
+    id: note
+    attributes:
+      label: Note (optional)
+      description: Anything useful, such as the field or the funding body. Do not include personal data.
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Confirmation
+      options:
+        - label: This link is the official vacancy page, not a job aggregator or a repost.
+          required: true
+        - label: The position is funded and still open.
+          required: true

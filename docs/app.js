@@ -385,8 +385,12 @@
     form.textContent = '';
 
     var typeCounts = countBy(function (r) { return r.type; });
-    var typeOptions = TYPE_ORDER.map(function (t) { return { value: t, label: TYPE_LABELS[t], count: typeCounts.get(t) || 0 }; });
-    form.appendChild(checkboxGroup('Opportunity type', 'type', typeOptions, state.types, false));
+    // Types with no active listings (for example Master's scholarships) stay supported in the data
+    // but are hidden here, unless one is currently selected from a shared link.
+    var typeOptions = TYPE_ORDER
+      .filter(function (t) { return (typeCounts.get(t) || 0) > 0 || state.types.has(t); })
+      .map(function (t) { return { value: t, label: TYPE_LABELS[t], count: typeCounts.get(t) || 0 }; });
+    if (typeOptions.length) form.appendChild(checkboxGroup('Opportunity type', 'type', typeOptions, state.types, false));
 
     var countryOptions = sortedOptions(countBy(function (r) { return r.countryCode; }), function (code) {
       var rec = data.find(function (r) { return r.countryCode === code; });
@@ -660,10 +664,12 @@
     var items = [
       ['Active opportunities', String(data.length)],
       ['PhD positions', String(byType.phd || 0)],
-      ['Postdoctoral positions', String(byType.postdoc || 0)],
-      ['Master\u2019s scholarships', String(byType.masters_scholarship || 0)],
-      ['Countries', String(countries.size)]
+      ['Postdoctoral positions', String(byType.postdoc || 0)]
     ];
+    // Other types only appear once they have active listings.
+    if (byType.masters_scholarship) items.push(['Master\u2019s scholarships', String(byType.masters_scholarship)]);
+    if (byType.research_position) items.push(['Research positions', String(byType.research_position)]);
+    items.push(['Countries', String(countries.size)]);
     var stats = $('stats');
     stats.textContent = '';
     items.forEach(function (item) {
@@ -693,10 +699,10 @@
     var sources = Array.from(new Set(data.map(function (r) { return r.raw.source_name; }))).map(sourceName).sort();
     var coverage;
     if (!data.length) {
-      coverage = 'No active listings are available right now. Worldwide coverage is the goal, not the current reach.';
+      coverage = 'No active listings are available right now. Check back soon.';
     } else {
       coverage = 'Current coverage: ' + plural(countryNames.length, 'country', 'countries') + ' (' + countryNames.join(', ') +
-        ') from ' + sources.join(' and ') + '. Worldwide coverage is the goal, not the current reach.';
+        ') from ' + sources.join(' and ') + '. More European sources are being added.';
     }
     $('coverage').textContent = coverage;
     $('about-coverage').textContent = coverage;
