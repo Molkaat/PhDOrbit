@@ -1,0 +1,46 @@
+name: Submit an opportunity
+description: Suggest a research opportunity for PhDOrbit
+title: "[Opportunity]: "
+labels:
+  - opportunity
+body:
+  - type: input
+    id: title
+    attributes:
+      label: Opportunity title
+      placeholder: PhD in ...
+    validations:
+      required: true
+  - type: input
+    id: institution
+    attributes:
+      label: Institution
+    validations:
+      required: true
+  - type: input
+    id: application_url
+    attributes:
+      label: Official application URL
+      description: Link to the institution's official application or position page.
+    validations:
+      required: true
+  - type: input
+    id: source_url
+    attributes:
+      label: Official source URL
+    validations:
+      required: true
+  - type: textarea
+    id: funding_deadline
+    attributes:
+      label: Funding and deadline
+      description: Include confirmed funding details and deadline, or say what is unknown.
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Confirmation
+      options:
+        - label: I checked the information against an official source.
+          required: true
