@@ -32,9 +32,9 @@ the institution before applying.
 ## Project status
 
 <!-- BEGIN GENERATED STATUS -->
-**Active opportunities:** 85  
+**Active opportunities:** 88  
 **Current coverage:** 2 countries (France, Netherlands); target scope: Europe  
-**Latest successful vacancy-page check:** 2026-12-19
+**Latest successful vacancy-page check:** 2026-12-26
 <!-- END GENERATED STATUS -->
 
 ## Engineering
@@ -86,9 +86,6 @@ Incomplete or uncertain candidates remain staged for a later retry.
 <!-- BEGIN GENERATED OPPORTUNITIES -->
 | Institution | Country | Position | Funding | Deadline | Apply |
 | --- | --- | --- | --- | --- | --- |
-| University of Groningen | Netherlands | PhD position RSO TraFFIC - AI and Space Domain Astronomy | €3,204–4,051/mo | 2026-12-20 | [Apply](https://www.academictransfer.com/en/jobs/365573/phd-position-rso-traffic-ai-and-space-domain-astronomy/apply/) |
-| University of Twente (UT) | Netherlands | Postdoc in Robotic instruments for minimally invasive surgery | €4,422–5,760/mo | 2026-12-20 | [Apply](https://www.academictransfer.com/en/jobs/365413/postdoc-in-robotic-instruments-for-minimally-invasive-surgery/apply/) |
-| Radboud University Medical Center (Radboudumc) | Netherlands | Postdoc 'AI for Thoracic Imaging and Precision Medicine in Radiology' | €3,724–5,867/mo | 2026-12-24 | [Apply](https://www.academictransfer.com/en/jobs/365999/postdoc-ai-for-thoracic-imaging-and-precision-medicine-in-radiology/apply/) |
 | Inria | France | Post-Doctorant F/H Cryptanalyse quantique des schémas post-quantiques à base de réseaux euclidiens et codes correcteurs | €2,788 gross | 2026-12-27 | [Apply](https://jobs.inria.fr/public/classic/en/offres/2026-10708/postuler) |
 | Maastro | Netherlands | Postdoctoral Researcher AI & Cancer Imaging | €4,824–7,269/mo | 2026-12-27 | [Apply](https://www.academictransfer.com/en/jobs/366099/postdoctoral-researcher-ai-cancer-imaging/apply/) |
 | Inria | France | PhD Position F/M SynthUS: differentiable domain randomisation for robust ultrasound foundation models | €2,300/mo gross | 2026-12-30 | [Apply](https://jobs.inria.fr/public/classic/en/offres/2026-10755/postuler) |
@@ -128,6 +125,7 @@ Incomplete or uncertain candidates remain staged for a later retry.
 | University Medical Centre Groningen (UMCG) | Netherlands | Postdoc in Deep Learning Propensity Weighting for Radiotherapy | €3,724/mo | 2027-01-04 | [Apply](https://www.academictransfer.com/en/jobs/366371/postdoc-in-deep-learning-propensity-weighting-for-radiotherapy/apply/) |
 | Vrije Universiteit Amsterdam (VU) | Netherlands | Postdoctoral Researcher: Leadership, AI and the Future of Work | €3,706–5,760/mo | 2027-01-05 | [Apply](https://www.academictransfer.com/en/jobs/365775/postdoctoral-researcher-leadership-ai-and-the-future-of-work/apply/) |
 | Inria | France | Post-Doctoral Research Visit F/M Postdoctoral Researcher in Neuro-Symbolic Explainability of Graph Neural Networks | paid position | 2027-01-06 | [Apply](https://jobs.inria.fr/public/classic/en/offres/2026-10798/postuler) |
+| Utrecht University | Netherlands | Postdoctoral Researcher: Regulating the Human Labour Behind AI | €3,706–5,760/mo | 2027-01-06 | [Apply](https://www.academictransfer.com/en/jobs/365977/postdoctoral-researcher-regulating-the-human-labour-behind-ai/apply/) |
 | University Medical Centre Groningen (UMCG) | Netherlands | PhD position: Safe deployment of semi-autonomous AI in radiology | €3,217/mo | 2027-01-07 | [Apply](https://www.academictransfer.com/en/jobs/365856/phd-position-safe-deployment-of-semi-autonomous-ai-in-radiology/apply/) |
 | University Medical Centre Groningen (UMCG) | Netherlands | PhD position in flexible printed electronics and sensing for smart vascular impl | €3,217/mo | 2027-01-13 | [Apply](https://www.academictransfer.com/en/jobs/365988/phd-position-in-flexible-printed-electronics-and-sensing-for-smart-vascular-impl/apply/) |
 | University of Amsterdam (UvA) | Netherlands | Two PhD Positions in AI for Science at the University of Amsterdam | €3,204–4,051/mo | 2027-01-15 | [Apply](https://www.academictransfer.com/en/jobs/365229/two-phd-positions-in-ai-for-science-at-the-university-of-amsterdam/apply/) |
@@ -138,6 +136,7 @@ Incomplete or uncertain candidates remain staged for a later retry.
 | Maastricht University (UM) | Netherlands | PhD Candidate in 3D integrative mass spectrometry based molecular imaging and automation | €3,204–4,051/mo | 2027-01-15 | [Apply](https://www.academictransfer.com/en/jobs/366477/phd-candidate-in-3d-integrative-mass-spectrometry-based-molecular-imaging-and-automation/apply/) |
 | Inria | France | Post-Doctoral Research Visit F/M Postdoctoral Researcher (M/F) – Online Adaptation for a Safe Hybrid RL-MPC Control System Applied to the Manipulation of Deformable Objects | €2,927/mo gross | 2027-01-15 | [Apply](https://jobs.inria.fr/public/classic/en/offres/2026-10786/postuler) |
 | Inria | France | Post-Doctoral Research Visit F/M Calibrating stochastic closure models for ocean simulation | paid position | 2027-01-15 | [Apply](https://jobs.inria.fr/public/classic/en/offres/2026-10830/postuler) |
+| DIFFER | Netherlands | Postdoc in AI-Driven Catalyst Discovery for Ammonia Synthesis (F/M/X) | €3,775–5,988/mo | 2027-01-15 | [Apply](https://www.academictransfer.com/en/jobs/366804/postdoc-in-ai-driven-catalyst-discovery-for-ammonia-synthesis-fmx/apply/) |
 | University of Twente (UT) | Netherlands | PhD position in IC Design group | €3,204–4,051/mo | 2027-01-16 | [Apply](https://www.academictransfer.com/en/jobs/362809/phd-position-in-ic-design-group/apply/) |
 | Delft University of Technology (TU Delft) | Netherlands | Two PhD Positions Cyber Security of Digital Substations for Power Grids Using AI | €3,204–4,051/mo | 2027-01-17 | [Apply](https://www.academictransfer.com/en/jobs/366452/two-phd-positions-cyber-security-of-digital-substations-for-power-grids-using-ai/apply/) |
 | Delft University of Technology (TU Delft) | Netherlands | Two PhD Positions Power System Resilience to Cyber Attacks Using AI | €3,204–4,051/mo | 2027-01-17 | [Apply](https://www.academictransfer.com/en/jobs/366453/two-phd-positions-power-system-resilience-to-cyber-attacks-using-ai/apply/) |
@@ -146,6 +145,9 @@ Incomplete or uncertain candidates remain staged for a later retry.
 | Inria | France | Post-Doctoral Research Visit F/M Postdoc: Fast glacial landscape evolution model | €2,927/mo gross | 2027-01-17 | [Apply](https://jobs.inria.fr/public/classic/en/offres/2026-10843/postuler) |
 | Eindhoven University of Technology (TU/e) | Netherlands | Postdoc in Human-Centred AI: Behavioural Interpretation, Explainability and AI Literacy | €4,422–5,760/mo | 2027-01-17 | [Apply](https://www.academictransfer.com/en/jobs/366510/postdoc-in-human-centred-ai-behavioural-interpretation-explainability-and-ai-literacy/apply/) |
 | Eindhoven University of Technology (TU/e) | Netherlands | Postdoc In Vision-Action Models for Industrial Robotic Manipulation | €4,422–5,760/mo | 2027-01-17 | [Apply](https://www.academictransfer.com/en/jobs/366548/postdoc-in-vision-action-models-for-industrial-robotic-manipulation/apply/) |
+| Eindhoven University of Technology (TU/e) | Netherlands | PhD in Power Electronics, Control and Grid Integration of Critical-Raw-Material-Reduced Wind Turbines | €3,204–4,051/mo | 2027-01-21 | [Apply](https://www.academictransfer.com/en/jobs/366719/phd-in-power-electronics-control-and-grid-integration-of-critical-raw-material-reduced-wind-turbines/apply/) |
+| Eindhoven University of Technology (TU/e) | Netherlands | PhD In heterogeneous photonic integration for microwave photonics | €3,204–4,051/mo | 2027-01-24 | [Apply](https://www.academictransfer.com/en/jobs/366729/phd-in-heterogeneous-photonic-integration-for-microwave-photonics/apply/) |
+| Eindhoven University of Technology (TU/e) | Netherlands | Postdoc In heterogeneous photonic integration for microwave photonics | €4,422–5,760/mo | 2027-01-24 | [Apply](https://www.academictransfer.com/en/jobs/366728/postdoc-in-heterogeneous-photonic-integration-for-microwave-photonics/apply/) |
 | University of Twente (UT) | Netherlands | PhD position ‘Restoring victims’ agency and communion through AI simulated encounters: VR-aided victim-offender mediation’ | €3,204–4,051/mo | 2027-01-25 | [Apply](https://www.academictransfer.com/en/jobs/366316/phd-position-restoring-victims-agency-and-communion-through-ai-simulated-encounters-vr-aided-victim-offender-mediation/apply/) |
 | Inria | France | PhD Position F/M Synthetic Network Traffic Generation for Intrusion Detection Evaluation | €2,300/mo gross | 2027-01-26 | [Apply](https://jobs.inria.fr/public/classic/en/offres/2026-10752/postuler) |
 | Leiden University | Netherlands | PhD candidate in sustainability assessment of electronics made from leaves (1.0 FTE) | €3,204–4,051/mo | 2027-01-28 | [Apply](https://www.academictransfer.com/en/jobs/366067/phd-candidate-in-sustainability-assessment-of-electronics-made-from-leaves-10-fte/apply/) |
@@ -162,6 +164,7 @@ Incomplete or uncertain candidates remain staged for a later retry.
 | Inria | France | Post-Doctoral Research Visit F/M \| Particle Picking and Identification in 2D Cryo-Electron Microscopy Images \| | €2,927/mo gross | 2027-02-03 | [Apply](https://jobs.inria.fr/public/classic/en/offres/2026-10792/postuler) |
 | Inria | France | PhD Position F/M Inverse problems for stochastic models under location uncertainty applied to ocean dynamics | €2,300/mo gross | 2027-02-15 | [Apply](https://jobs.inria.fr/public/classic/en/offres/2026-10831/postuler) |
 | Tilburg University | Netherlands | PhD Candidate to develop a 4-year PhD project on the topic: Who Holds the Power? Public–Private Partnerships in the Age of AI | €3,204–4,051/mo | 2027-02-19 | [Apply](https://www.academictransfer.com/en/jobs/366590/phd-candidate-to-develop-a-4-year-phd-project-on-the-topic-who-holds-the-power-publicprivate-partnerships-in-the-age-of-ai/apply/) |
+| AMOLF | Netherlands | PhD student: Programmable optomechanical networks as microscopic machines | €3,115/mo | 2027-02-21 | [Apply](https://www.academictransfer.com/en/jobs/366823/phd-student-programmable-optomechanical-networks-as-microscopic-machines/apply/) |
 | University of Groningen | Netherlands | PhD position in Event-Based Optical Flow and Egomotion Estimation for Robot Navigation | €3,204–4,051/mo | 2027-02-26 | [Apply](https://www.academictransfer.com/en/jobs/366632/phd-position-in-event-based-optical-flow-and-egomotion-estimation-for-robot-navigation/apply/) |
 | Inria | France | PhD Position F/M AI Agents and Privacy — Planning and Decision-Making with a Minimum of Personal Data | €2,300/mo gross | 2027-02-28 | [Apply](https://jobs.inria.fr/public/classic/en/offres/2026-10766/postuler) |
 | Inria | France | Post-Doctoral Research Visit F/M Postdoctoral position in Quantum Information Theory | paid position | 2027-02-28 | [Apply](https://jobs.inria.fr/public/classic/en/offres/2026-10243/postuler) |
