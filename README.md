@@ -32,9 +32,9 @@ the institution before applying.
 ## Project status
 
 <!-- BEGIN GENERATED STATUS -->
-**Active opportunities:** 88  
+**Active opportunities:** 87  
 **Current coverage:** 2 countries (France, Netherlands); target scope: Europe  
-**Latest successful vacancy-page check:** 2026-12-27
+**Latest successful vacancy-page check:** 2026-12-28
 <!-- END GENERATED STATUS -->
 
 ## Engineering
@@ -86,8 +86,6 @@ Incomplete or uncertain candidates remain staged for a later retry.
 <!-- BEGIN GENERATED OPPORTUNITIES -->
 | Institution | Country | Position | Funding | Deadline | Apply |
 | --- | --- | --- | --- | --- | --- |
-| Inria | France | Post-Doctorant F/H Cryptanalyse quantique des schémas post-quantiques à base de réseaux euclidiens et codes correcteurs | €2,788 gross | 2026-12-27 | [Apply](https://jobs.inria.fr/public/classic/en/offres/2026-10708/postuler) |
-| Maastro | Netherlands | Postdoctoral Researcher AI & Cancer Imaging | €4,824–7,269/mo | 2026-12-27 | [Apply](https://www.academictransfer.com/en/jobs/366099/postdoctoral-researcher-ai-cancer-imaging/apply/) |
 | Inria | France | PhD Position F/M SynthUS: differentiable domain randomisation for robust ultrasound foundation models | €2,300/mo gross | 2026-12-30 | [Apply](https://jobs.inria.fr/public/classic/en/offres/2026-10755/postuler) |
 | Inria | France | Post-Doctorant F/H Cryptanalyse quantique de réseaux euclidiens | €2,927 gross | 2026-12-30 | [Apply](https://jobs.inria.fr/public/classic/en/offres/2026-10773/postuler) |
 | Inria | France | PhD Position F/M Making Caches Predictable: Bounded Lifetime Monitoring and Management for Real-Time Systems | €2,300/mo gross | 2026-12-31 | [Apply](https://jobs.inria.fr/public/classic/en/offres/2026-10584/postuler) |
@@ -152,6 +150,7 @@ Incomplete or uncertain candidates remain staged for a later retry.
 | Inria | France | PhD Position F/M Synthetic Network Traffic Generation for Intrusion Detection Evaluation | €2,300/mo gross | 2027-01-26 | [Apply](https://jobs.inria.fr/public/classic/en/offres/2026-10752/postuler) |
 | Leiden University | Netherlands | PhD candidate in sustainability assessment of electronics made from leaves (1.0 FTE) | €3,204–4,051/mo | 2027-01-28 | [Apply](https://www.academictransfer.com/en/jobs/366067/phd-candidate-in-sustainability-assessment-of-electronics-made-from-leaves-10-fte/apply/) |
 | Leiden University | Netherlands | Postdoc in sustainability assessment of electronics made from leaves (1.0 FTE) | €3,706–5,760/mo | 2027-01-28 | [Apply](https://www.academictransfer.com/en/jobs/366544/postdoc-in-sustainability-assessment-of-electronics-made-from-leaves-10-fte/apply/) |
+| Inria | France | Post-Doctoral Research Visit F/M Human-AI Interactions in Medical Contexts | €2,927/mo gross | 2027-01-28 | [Apply](https://jobs.inria.fr/public/classic/en/offres/2026-10862/postuler) |
 | University of Twente (UT) | Netherlands | PhD Position on Self-healing, energy-aware non-terrestrial networks for 6G | €3,204–4,051/mo | 2027-01-30 | [Apply](https://www.academictransfer.com/en/jobs/366671/phd-position-on-self-healing-energy-aware-non-terrestrial-networks-for-6g/apply/) |
 | Eindhoven University of Technology (TU/e) | Netherlands | PhD in Super-Resolution microscopy of clinical biopsies for AI-driven precision medicine | €3,204–4,051/mo | 2027-01-30 | [Apply](https://www.academictransfer.com/en/jobs/366164/phd-in-super-resolution-microscopy-of-clinical-biopsies-for-ai-driven-precision-medicine/apply/) |
 | Tilburg University | Netherlands | PhD researcher on AI-assisted reverse engineering of integrated circuits (1 FTE) | €3,059–3,881/mo | 2027-01-31 | [Apply](https://www.academictransfer.com/en/jobs/365894/phd-researcher-on-ai-assisted-reverse-engineering-of-integrated-circuits-1-fte/apply/) |
