@@ -34,7 +34,7 @@ the institution before applying.
 <!-- BEGIN GENERATED STATUS -->
 **Active opportunities:** 87  
 **Current coverage:** 2 countries (France, Netherlands); target scope: Europe  
-**Latest successful vacancy-page check:** 2026-12-29
+**Latest successful vacancy-page check:** 2026-12-30
 <!-- END GENERATED STATUS -->
 
 ## Engineering
@@ -99,7 +99,6 @@ Incomplete or uncertain candidates remain staged for a later retry.
 | Inria | France | Post-Doctoral Research Visit F/M Learning crowd dynamics from real-world data | €2,788/mo gross | 2026-12-31 | [Apply](https://jobs.inria.fr/public/classic/en/offres/2026-10560/postuler) |
 | Inria | France | Post-Doctoral Research Visit F/M Crowd dynamics data acquisition and processing for large-scale dataset construction | €2,788/mo gross | 2026-12-31 | [Apply](https://jobs.inria.fr/public/classic/en/offres/2026-10559/postuler) |
 | Inria | France | Post-Doctoral Research Visit F/M Model placement in inference delivery networks | €2,788/mo gross | 2026-12-31 | [Apply](https://jobs.inria.fr/public/classic/en/offres/2025-08759/postuler) |
-| Inria | France | Post-Doctoral Research Visit F/M Reliability Assessment and Fault-Tolerance Methods for Cloud FPGA and PIM Accelerators | €2,927/mo gross | 2026-12-31 | [Apply](https://jobs.inria.fr/public/classic/en/offres/2026-10635/postuler) |
 | Inria | France | Post-Doctoral Research Visit F/M Euro-3C : data management across computing continuum | €2,927/mo | 2026-12-31 | [Apply](https://jobs.inria.fr/public/classic/en/offres/2026-10672/postuler) |
 | Inria | France | Post-Doctoral Research Visit F/M Safe Planning for Markov Decision Processes via Shielding | €2,927/mo gross | 2026-12-31 | [Apply](https://jobs.inria.fr/public/classic/en/offres/2026-10718/postuler) |
 | Inria | France | Post-Doctorant F/H • Ce que les plateformes montrent, ce que les gens lisent : l'exposition à l'information des utilisateurs français | €2,927/mo gross | 2026-12-31 | [Apply](https://jobs.inria.fr/public/classic/en/offres/2026-10825/postuler) |
@@ -173,6 +172,7 @@ Incomplete or uncertain candidates remain staged for a later retry.
 | Inria | France | Post-Doctoral Research Visit F/M Generalisable early classification of bovine embryo morphokinetic profiles from time-lapse videomicroscopy | €2,788/mo gross | 2027-03-31 | [Apply](https://jobs.inria.fr/public/classic/en/offres/2026-10546/postuler) |
 | Inria | France | PhD Position F/M Crossing the Dimensional Divide—Transitional Visualizations of Molecules | €2,300/mo gross | 2027-04-30 | [Apply](https://jobs.inria.fr/public/classic/en/offres/2026-10743/postuler) |
 | Inria | France | PhD Position F/M Visualization of the Plausibility and Bias for Data Resources used in a Geographic Digital Twin | €2,300/mo gross | 2027-04-30 | [Apply](https://jobs.inria.fr/public/classic/en/offres/2026-10501/postuler) |
+| Inria | France | Post-Doctoral Research Visit F/M Reliability Assessment and Fault-Tolerance Methods for Cloud FPGA and PIM Accelerators | €2,927/mo gross | 2027-04-30 | [Apply](https://jobs.inria.fr/public/classic/en/offres/2026-10635/postuler) |
 <!-- END GENERATED OPPORTUNITIES -->
 
 ## Current functionality
