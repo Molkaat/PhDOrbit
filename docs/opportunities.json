@@ -1,88 +1,18 @@
 {
   "schema_version": 1,
-  "last_successful_check": "2026-12-30",
+  "last_successful_check": "2026-12-31",
   "max_check_age_days": 14,
   "counts": {
-    "total": 87,
+    "total": 82,
     "by_type": {
-      "phd": 50,
+      "phd": 46,
       "masters_scholarship": 0,
-      "postdoc": 37,
+      "postdoc": 36,
       "research_position": 0
     },
     "countries": 2
   },
   "opportunities": [
-    {
-      "id": "inria-2026-10755",
-      "title": "PhD Position F/M SynthUS: differentiable domain randomisation for robust ultrasound foundation models",
-      "institution": "Inria",
-      "country_code": "FR",
-      "country": "France",
-      "region": "Europe",
-      "type": "phd",
-      "research_areas": [
-        "Artificial Intelligence",
-        "Optimization and Modelling"
-      ],
-      "application_deadline": "2026-12-30",
-      "deadline_type": "fixed",
-      "funding": {
-        "status": "fully_funded",
-        "salary_min": 2300.0,
-        "salary_max": null,
-        "currency": "EUR",
-        "payment_period": "monthly",
-        "gross_net": "gross",
-        "duration_months": 36,
-        "tuition_coverage": "unknown"
-      },
-      "international_eligibility": "unknown",
-      "eligibility_restrictions": [
-        "Access requires authorization from the unit director after a favourable Ministerial decision; an unfavourable decision cancels the appointment."
-      ],
-      "official_source_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10755",
-      "application_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10755/postuler",
-      "source_name": "inria",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
-      "verification_status": "automatically_validated"
-    },
-    {
-      "id": "inria-2026-10773",
-      "title": "Post-Doctorant F/H Cryptanalyse quantique de réseaux euclidiens",
-      "institution": "Inria",
-      "country_code": "FR",
-      "country": "France",
-      "region": "Europe",
-      "type": "postdoc",
-      "research_areas": [
-        "Computer Science",
-        "Cybersecurity"
-      ],
-      "application_deadline": "2026-12-30",
-      "deadline_type": "fixed",
-      "funding": {
-        "status": "paid_position",
-        "salary_min": 2927.0,
-        "salary_max": null,
-        "currency": "EUR",
-        "payment_period": "unknown",
-        "gross_net": "gross",
-        "duration_months": 12,
-        "tuition_coverage": "unknown"
-      },
-      "international_eligibility": "unknown",
-      "eligibility_restrictions": [
-        "Access requires authorization from the unit director after a favourable Ministerial decision; an unfavourable decision cancels the appointment."
-      ],
-      "official_source_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10773",
-      "application_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10773/postuler",
-      "source_name": "inria",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
-      "verification_status": "automatically_validated"
-    },
     {
       "id": "academictransfer-365224",
       "title": "Postdoctoral Researcher in AI for Understanding Visual Narratives",
@@ -111,72 +41,8 @@
       "official_source_url": "https://www.academictransfer.com/en/jobs/365224/postdoctoral-researcher-in-ai-for-understanding-visual-narratives/",
       "application_url": "https://www.academictransfer.com/en/jobs/365224/postdoctoral-researcher-in-ai-for-understanding-visual-narratives/apply/",
       "source_name": "academictransfer",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
-      "verification_status": "automatically_validated"
-    },
-    {
-      "id": "academictransfer-365679",
-      "title": "PhD position: Ultra-high-current power supplies for AI processors in satellites",
-      "institution": "University of Twente (UT)",
-      "country_code": "NL",
-      "country": "Netherlands",
-      "region": "Europe",
-      "type": "phd",
-      "research_areas": [
-        "Artificial Intelligence"
-      ],
-      "application_deadline": "2026-12-31",
-      "deadline_type": "fixed",
-      "funding": {
-        "status": "fully_funded",
-        "salary_min": 3204.0,
-        "salary_max": 4051.0,
-        "currency": "EUR",
-        "payment_period": "monthly",
-        "gross_net": "unknown",
-        "duration_months": null,
-        "tuition_coverage": "unknown"
-      },
-      "international_eligibility": "unknown",
-      "eligibility_restrictions": [],
-      "official_source_url": "https://www.academictransfer.com/en/jobs/365679/phd-position-ultra-high-current-power-supplies-for-ai-processors-in-satellites/",
-      "application_url": "https://www.academictransfer.com/en/jobs/365679/phd-position-ultra-high-current-power-supplies-for-ai-processors-in-satellites/apply/",
-      "source_name": "academictransfer",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
-      "verification_status": "automatically_validated"
-    },
-    {
-      "id": "academictransfer-365680",
-      "title": "PhD position: Smart latching current limiters with AI-based anomaly detection for spacecraft",
-      "institution": "University of Twente (UT)",
-      "country_code": "NL",
-      "country": "Netherlands",
-      "region": "Europe",
-      "type": "phd",
-      "research_areas": [
-        "Artificial Intelligence"
-      ],
-      "application_deadline": "2026-12-31",
-      "deadline_type": "fixed",
-      "funding": {
-        "status": "fully_funded",
-        "salary_min": 3204.0,
-        "salary_max": 4051.0,
-        "currency": "EUR",
-        "payment_period": "monthly",
-        "gross_net": "unknown",
-        "duration_months": null,
-        "tuition_coverage": "unknown"
-      },
-      "international_eligibility": "unknown",
-      "eligibility_restrictions": [],
-      "official_source_url": "https://www.academictransfer.com/en/jobs/365680/phd-position-smart-latching-current-limiters-with-ai-based-anomaly-detection-for-spacecraft/",
-      "application_url": "https://www.academictransfer.com/en/jobs/365680/phd-position-smart-latching-current-limiters-with-ai-based-anomaly-detection-for-spacecraft/apply/",
-      "source_name": "academictransfer",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -208,40 +74,8 @@
       "official_source_url": "https://www.academictransfer.com/en/jobs/365796/phd-positions-wireless-comms-computer-networks-satellite-systems-and-cybersecurity/",
       "application_url": "https://www.academictransfer.com/en/jobs/365796/phd-positions-wireless-comms-computer-networks-satellite-systems-and-cybersecurity/apply/",
       "source_name": "academictransfer",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
-      "verification_status": "automatically_validated"
-    },
-    {
-      "id": "academictransfer-365915",
-      "title": "PhD position AI-driven RAN management schemes for resilient & sustainable 6G",
-      "institution": "University of Twente (UT)",
-      "country_code": "NL",
-      "country": "Netherlands",
-      "region": "Europe",
-      "type": "phd",
-      "research_areas": [
-        "Artificial Intelligence"
-      ],
-      "application_deadline": "2026-12-31",
-      "deadline_type": "fixed",
-      "funding": {
-        "status": "fully_funded",
-        "salary_min": 3204.0,
-        "salary_max": 4051.0,
-        "currency": "EUR",
-        "payment_period": "monthly",
-        "gross_net": "unknown",
-        "duration_months": null,
-        "tuition_coverage": "unknown"
-      },
-      "international_eligibility": "unknown",
-      "eligibility_restrictions": [],
-      "official_source_url": "https://www.academictransfer.com/en/jobs/365915/phd-position-ai-driven-ran-management-schemes-for-resilient-sustainable-6g/",
-      "application_url": "https://www.academictransfer.com/en/jobs/365915/phd-position-ai-driven-ran-management-schemes-for-resilient-sustainable-6g/apply/",
-      "source_name": "academictransfer",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -272,8 +106,8 @@
       "official_source_url": "https://www.academictransfer.com/en/jobs/366275/postdoctoral-researcher-in-mechanistic-interpretability-for-geometric-deep-learning/",
       "application_url": "https://www.academictransfer.com/en/jobs/366275/postdoctoral-researcher-in-mechanistic-interpretability-for-geometric-deep-learning/apply/",
       "source_name": "academictransfer",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -309,8 +143,8 @@
       "official_source_url": "https://jobs.inria.fr/public/classic/en/offres/2025-08759",
       "application_url": "https://jobs.inria.fr/public/classic/en/offres/2025-08759/postuler",
       "source_name": "inria",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -343,8 +177,8 @@
       "official_source_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10370",
       "application_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10370/postuler",
       "source_name": "inria",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -377,8 +211,8 @@
       "official_source_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10559",
       "application_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10559/postuler",
       "source_name": "inria",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -412,8 +246,8 @@
       "official_source_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10560",
       "application_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10560/postuler",
       "source_name": "inria",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -449,8 +283,8 @@
       "official_source_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10584",
       "application_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10584/postuler",
       "source_name": "inria",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -486,8 +320,8 @@
       "official_source_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10585",
       "application_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10585/postuler",
       "source_name": "inria",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -521,8 +355,8 @@
       "official_source_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10672",
       "application_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10672/postuler",
       "source_name": "inria",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -556,8 +390,8 @@
       "official_source_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10682",
       "application_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10682/postuler",
       "source_name": "inria",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -591,8 +425,8 @@
       "official_source_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10718",
       "application_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10718/postuler",
       "source_name": "inria",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -625,8 +459,8 @@
       "official_source_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10825",
       "application_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10825/postuler",
       "source_name": "inria",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -659,8 +493,8 @@
       "official_source_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10826",
       "application_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10826/postuler",
       "source_name": "inria",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -691,8 +525,8 @@
       "official_source_url": "https://www.academictransfer.com/en/jobs/363735/phd-in-fast-controlled-photonic-integrated-switches-for-high-performance-artificial-intelligence-compute-clusters/",
       "application_url": "https://www.academictransfer.com/en/jobs/363735/phd-in-fast-controlled-photonic-integrated-switches-for-high-performance-artificial-intelligence-compute-clusters/apply/",
       "source_name": "academictransfer",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -723,8 +557,8 @@
       "official_source_url": "https://www.academictransfer.com/en/jobs/366034/postdoc-in-cyber-physical-wireless-security/",
       "application_url": "https://www.academictransfer.com/en/jobs/366034/postdoc-in-cyber-physical-wireless-security/apply/",
       "source_name": "academictransfer",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -755,8 +589,8 @@
       "official_source_url": "https://www.academictransfer.com/en/jobs/366281/phd-in-next-generation-mechanisticai-hybrid-modeling-for-coronary-artery-disease/",
       "application_url": "https://www.academictransfer.com/en/jobs/366281/phd-in-next-generation-mechanisticai-hybrid-modeling-for-coronary-artery-disease/apply/",
       "source_name": "academictransfer",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -787,8 +621,8 @@
       "official_source_url": "https://www.academictransfer.com/en/jobs/366282/postdoc-in-agentic-ai-and-clinical-data-infrastructures/",
       "application_url": "https://www.academictransfer.com/en/jobs/366282/postdoc-in-agentic-ai-and-clinical-data-infrastructures/apply/",
       "source_name": "academictransfer",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -819,8 +653,8 @@
       "official_source_url": "https://www.academictransfer.com/en/jobs/366294/phd-in-ai-driven-decision-support-for-cardiac-surgery/",
       "application_url": "https://www.academictransfer.com/en/jobs/366294/phd-in-ai-driven-decision-support-for-cardiac-surgery/apply/",
       "source_name": "academictransfer",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -851,8 +685,8 @@
       "official_source_url": "https://www.academictransfer.com/en/jobs/366315/phd-position-data-driven-support-for-women-at-work-during-the-menopausal-transition/",
       "application_url": "https://www.academictransfer.com/en/jobs/366315/phd-position-data-driven-support-for-women-at-work-during-the-menopausal-transition/apply/",
       "source_name": "academictransfer",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -883,8 +717,8 @@
       "official_source_url": "https://www.academictransfer.com/en/jobs/365242/postdoc-ai-enabled-decision-support-and-data-integration/",
       "application_url": "https://www.academictransfer.com/en/jobs/365242/postdoc-ai-enabled-decision-support-and-data-integration/apply/",
       "source_name": "academictransfer",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -915,8 +749,8 @@
       "official_source_url": "https://www.academictransfer.com/en/jobs/365669/phd-position-understanding-incentives-for-software-reuse/",
       "application_url": "https://www.academictransfer.com/en/jobs/365669/phd-position-understanding-incentives-for-software-reuse/apply/",
       "source_name": "academictransfer",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -947,8 +781,8 @@
       "official_source_url": "https://www.academictransfer.com/en/jobs/365745/phd-position-statistical-and-machine-learning-descriptors-for-metallic-microstructures/",
       "application_url": "https://www.academictransfer.com/en/jobs/365745/phd-position-statistical-and-machine-learning-descriptors-for-metallic-microstructures/apply/",
       "source_name": "academictransfer",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -979,8 +813,8 @@
       "official_source_url": "https://www.academictransfer.com/en/jobs/366163/phd-on-hardware-accelerated-edge-ai/",
       "application_url": "https://www.academictransfer.com/en/jobs/366163/phd-on-hardware-accelerated-edge-ai/apply/",
       "source_name": "academictransfer",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -1011,8 +845,8 @@
       "official_source_url": "https://www.academictransfer.com/en/jobs/366371/postdoc-in-deep-learning-propensity-weighting-for-radiotherapy/",
       "application_url": "https://www.academictransfer.com/en/jobs/366371/postdoc-in-deep-learning-propensity-weighting-for-radiotherapy/apply/",
       "source_name": "academictransfer",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -1047,8 +881,8 @@
       "official_source_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10787",
       "application_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10787/postuler",
       "source_name": "inria",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -1083,8 +917,8 @@
       "official_source_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10788",
       "application_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10788/postuler",
       "source_name": "inria",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -1118,8 +952,8 @@
       "official_source_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10791",
       "application_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10791/postuler",
       "source_name": "inria",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -1153,8 +987,8 @@
       "official_source_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10793",
       "application_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10793/postuler",
       "source_name": "inria",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -1185,8 +1019,8 @@
       "official_source_url": "https://www.academictransfer.com/en/jobs/365775/postdoctoral-researcher-leadership-ai-and-the-future-of-work/",
       "application_url": "https://www.academictransfer.com/en/jobs/365775/postdoctoral-researcher-leadership-ai-and-the-future-of-work/apply/",
       "source_name": "academictransfer",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -1217,8 +1051,8 @@
       "official_source_url": "https://www.academictransfer.com/en/jobs/365977/postdoctoral-researcher-regulating-the-human-labour-behind-ai/",
       "application_url": "https://www.academictransfer.com/en/jobs/365977/postdoctoral-researcher-regulating-the-human-labour-behind-ai/apply/",
       "source_name": "academictransfer",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -1251,8 +1085,8 @@
       "official_source_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10798",
       "application_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10798/postuler",
       "source_name": "inria",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -1283,8 +1117,8 @@
       "official_source_url": "https://www.academictransfer.com/en/jobs/365856/phd-position-safe-deployment-of-semi-autonomous-ai-in-radiology/",
       "application_url": "https://www.academictransfer.com/en/jobs/365856/phd-position-safe-deployment-of-semi-autonomous-ai-in-radiology/apply/",
       "source_name": "academictransfer",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -1315,8 +1149,8 @@
       "official_source_url": "https://www.academictransfer.com/en/jobs/365988/phd-position-in-flexible-printed-electronics-and-sensing-for-smart-vascular-impl/",
       "application_url": "https://www.academictransfer.com/en/jobs/365988/phd-position-in-flexible-printed-electronics-and-sensing-for-smart-vascular-impl/apply/",
       "source_name": "academictransfer",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -1347,8 +1181,8 @@
       "official_source_url": "https://www.academictransfer.com/en/jobs/365229/two-phd-positions-in-ai-for-science-at-the-university-of-amsterdam/",
       "application_url": "https://www.academictransfer.com/en/jobs/365229/two-phd-positions-in-ai-for-science-at-the-university-of-amsterdam/apply/",
       "source_name": "academictransfer",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -1379,8 +1213,8 @@
       "official_source_url": "https://www.academictransfer.com/en/jobs/366084/phd-position-computer-security-and-applied-cryptography/",
       "application_url": "https://www.academictransfer.com/en/jobs/366084/phd-position-computer-security-and-applied-cryptography/apply/",
       "source_name": "academictransfer",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -1411,8 +1245,8 @@
       "official_source_url": "https://www.academictransfer.com/en/jobs/366090/phd-in-bayesian-statistics-and-deep-learning/",
       "application_url": "https://www.academictransfer.com/en/jobs/366090/phd-in-bayesian-statistics-and-deep-learning/apply/",
       "source_name": "academictransfer",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -1443,8 +1277,8 @@
       "official_source_url": "https://www.academictransfer.com/en/jobs/366105/phd-position-in-responsible-ai/",
       "application_url": "https://www.academictransfer.com/en/jobs/366105/phd-position-in-responsible-ai/apply/",
       "source_name": "academictransfer",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -1475,8 +1309,8 @@
       "official_source_url": "https://www.academictransfer.com/en/jobs/366229/phd-position-biodegradable-wireless-implants-for-peripheral-nerve-regeneration/",
       "application_url": "https://www.academictransfer.com/en/jobs/366229/phd-position-biodegradable-wireless-implants-for-peripheral-nerve-regeneration/apply/",
       "source_name": "academictransfer",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -1507,8 +1341,8 @@
       "official_source_url": "https://www.academictransfer.com/en/jobs/366477/phd-candidate-in-3d-integrative-mass-spectrometry-based-molecular-imaging-and-automation/",
       "application_url": "https://www.academictransfer.com/en/jobs/366477/phd-candidate-in-3d-integrative-mass-spectrometry-based-molecular-imaging-and-automation/apply/",
       "source_name": "academictransfer",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -1539,8 +1373,8 @@
       "official_source_url": "https://www.academictransfer.com/en/jobs/366804/postdoc-in-ai-driven-catalyst-discovery-for-ammonia-synthesis-fmx/",
       "application_url": "https://www.academictransfer.com/en/jobs/366804/postdoc-in-ai-driven-catalyst-discovery-for-ammonia-synthesis-fmx/apply/",
       "source_name": "academictransfer",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -1574,8 +1408,8 @@
       "official_source_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10786",
       "application_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10786/postuler",
       "source_name": "inria",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -1608,8 +1442,8 @@
       "official_source_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10830",
       "application_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10830/postuler",
       "source_name": "inria",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -1640,8 +1474,8 @@
       "official_source_url": "https://www.academictransfer.com/en/jobs/362809/phd-position-in-ic-design-group/",
       "application_url": "https://www.academictransfer.com/en/jobs/362809/phd-position-in-ic-design-group/apply/",
       "source_name": "academictransfer",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -1673,8 +1507,8 @@
       "official_source_url": "https://www.academictransfer.com/en/jobs/366452/two-phd-positions-cyber-security-of-digital-substations-for-power-grids-using-ai/",
       "application_url": "https://www.academictransfer.com/en/jobs/366452/two-phd-positions-cyber-security-of-digital-substations-for-power-grids-using-ai/apply/",
       "source_name": "academictransfer",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -1705,8 +1539,8 @@
       "official_source_url": "https://www.academictransfer.com/en/jobs/366453/two-phd-positions-power-system-resilience-to-cyber-attacks-using-ai/",
       "application_url": "https://www.academictransfer.com/en/jobs/366453/two-phd-positions-power-system-resilience-to-cyber-attacks-using-ai/apply/",
       "source_name": "academictransfer",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -1737,8 +1571,8 @@
       "official_source_url": "https://www.academictransfer.com/en/jobs/366510/postdoc-in-human-centred-ai-behavioural-interpretation-explainability-and-ai-literacy/",
       "application_url": "https://www.academictransfer.com/en/jobs/366510/postdoc-in-human-centred-ai-behavioural-interpretation-explainability-and-ai-literacy/apply/",
       "source_name": "academictransfer",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -1769,8 +1603,8 @@
       "official_source_url": "https://www.academictransfer.com/en/jobs/366548/postdoc-in-vision-action-models-for-industrial-robotic-manipulation/",
       "application_url": "https://www.academictransfer.com/en/jobs/366548/postdoc-in-vision-action-models-for-industrial-robotic-manipulation/apply/",
       "source_name": "academictransfer",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -1803,8 +1637,8 @@
       "official_source_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10811",
       "application_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10811/postuler",
       "source_name": "inria",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -1840,8 +1674,8 @@
       "official_source_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10843",
       "application_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10843/postuler",
       "source_name": "inria",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -1875,8 +1709,8 @@
       "official_source_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10844",
       "application_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10844/postuler",
       "source_name": "inria",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -1907,8 +1741,8 @@
       "official_source_url": "https://www.academictransfer.com/en/jobs/366719/phd-in-power-electronics-control-and-grid-integration-of-critical-raw-material-reduced-wind-turbines/",
       "application_url": "https://www.academictransfer.com/en/jobs/366719/phd-in-power-electronics-control-and-grid-integration-of-critical-raw-material-reduced-wind-turbines/apply/",
       "source_name": "academictransfer",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -1939,8 +1773,8 @@
       "official_source_url": "https://www.academictransfer.com/en/jobs/366728/postdoc-in-heterogeneous-photonic-integration-for-microwave-photonics/",
       "application_url": "https://www.academictransfer.com/en/jobs/366728/postdoc-in-heterogeneous-photonic-integration-for-microwave-photonics/apply/",
       "source_name": "academictransfer",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -1971,8 +1805,8 @@
       "official_source_url": "https://www.academictransfer.com/en/jobs/366729/phd-in-heterogeneous-photonic-integration-for-microwave-photonics/",
       "application_url": "https://www.academictransfer.com/en/jobs/366729/phd-in-heterogeneous-photonic-integration-for-microwave-photonics/apply/",
       "source_name": "academictransfer",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -2003,8 +1837,8 @@
       "official_source_url": "https://www.academictransfer.com/en/jobs/366316/phd-position-restoring-victims-agency-and-communion-through-ai-simulated-encounters-vr-aided-victim-offender-mediation/",
       "application_url": "https://www.academictransfer.com/en/jobs/366316/phd-position-restoring-victims-agency-and-communion-through-ai-simulated-encounters-vr-aided-victim-offender-mediation/apply/",
       "source_name": "academictransfer",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -2039,8 +1873,8 @@
       "official_source_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10752",
       "application_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10752/postuler",
       "source_name": "inria",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -2071,8 +1905,8 @@
       "official_source_url": "https://www.academictransfer.com/en/jobs/366067/phd-candidate-in-sustainability-assessment-of-electronics-made-from-leaves-10-fte/",
       "application_url": "https://www.academictransfer.com/en/jobs/366067/phd-candidate-in-sustainability-assessment-of-electronics-made-from-leaves-10-fte/apply/",
       "source_name": "academictransfer",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -2103,8 +1937,8 @@
       "official_source_url": "https://www.academictransfer.com/en/jobs/366544/postdoc-in-sustainability-assessment-of-electronics-made-from-leaves-10-fte/",
       "application_url": "https://www.academictransfer.com/en/jobs/366544/postdoc-in-sustainability-assessment-of-electronics-made-from-leaves-10-fte/apply/",
       "source_name": "academictransfer",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -2137,8 +1971,8 @@
       "official_source_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10862",
       "application_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10862/postuler",
       "source_name": "inria",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -2169,8 +2003,8 @@
       "official_source_url": "https://www.academictransfer.com/en/jobs/366164/phd-in-super-resolution-microscopy-of-clinical-biopsies-for-ai-driven-precision-medicine/",
       "application_url": "https://www.academictransfer.com/en/jobs/366164/phd-in-super-resolution-microscopy-of-clinical-biopsies-for-ai-driven-precision-medicine/apply/",
       "source_name": "academictransfer",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -2199,8 +2033,8 @@
       "official_source_url": "https://www.academictransfer.com/en/jobs/366671/phd-position-on-self-healing-energy-aware-non-terrestrial-networks-for-6g/",
       "application_url": "https://www.academictransfer.com/en/jobs/366671/phd-position-on-self-healing-energy-aware-non-terrestrial-networks-for-6g/apply/",
       "source_name": "academictransfer",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -2232,8 +2066,8 @@
       "official_source_url": "https://www.academictransfer.com/en/jobs/365894/phd-researcher-on-ai-assisted-reverse-engineering-of-integrated-circuits-1-fte/",
       "application_url": "https://www.academictransfer.com/en/jobs/365894/phd-researcher-on-ai-assisted-reverse-engineering-of-integrated-circuits-1-fte/apply/",
       "source_name": "academictransfer",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -2264,8 +2098,8 @@
       "official_source_url": "https://www.academictransfer.com/en/jobs/366266/phd-position-world-models-and-control-for-complex-robot-embodiments/",
       "application_url": "https://www.academictransfer.com/en/jobs/366266/phd-position-world-models-and-control-for-complex-robot-embodiments/apply/",
       "source_name": "academictransfer",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -2294,8 +2128,8 @@
       "official_source_url": "https://www.academictransfer.com/en/jobs/366394/phd-position-digital-twin-classicquantum-networks/",
       "application_url": "https://www.academictransfer.com/en/jobs/366394/phd-position-digital-twin-classicquantum-networks/apply/",
       "source_name": "academictransfer",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -2326,8 +2160,8 @@
       "official_source_url": "https://www.academictransfer.com/en/jobs/366454/phd-candidate-interactive-explainable-ai-for-dynamic-risk-prediction-counterfactual-reasoning-and-user-interfaces/",
       "application_url": "https://www.academictransfer.com/en/jobs/366454/phd-candidate-interactive-explainable-ai-for-dynamic-risk-prediction-counterfactual-reasoning-and-user-interfaces/apply/",
       "source_name": "academictransfer",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -2358,8 +2192,8 @@
       "official_source_url": "https://www.academictransfer.com/en/jobs/366593/phd-position-in-low-power-edge-ai-for-wildlife-monitoring/",
       "application_url": "https://www.academictransfer.com/en/jobs/366593/phd-position-in-low-power-edge-ai-for-wildlife-monitoring/apply/",
       "source_name": "academictransfer",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -2392,8 +2226,8 @@
       "official_source_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10557",
       "application_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10557/postuler",
       "source_name": "inria",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -2424,8 +2258,8 @@
       "official_source_url": "https://www.academictransfer.com/en/jobs/366443/phd-student-mfx-on-the-subject-of-generative-ai-and-more/",
       "application_url": "https://www.academictransfer.com/en/jobs/366443/phd-student-mfx-on-the-subject-of-generative-ai-and-more/apply/",
       "source_name": "academictransfer",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -2460,8 +2294,8 @@
       "official_source_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10792",
       "application_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10792/postuler",
       "source_name": "inria",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -2494,8 +2328,8 @@
       "official_source_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10831",
       "application_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10831/postuler",
       "source_name": "inria",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -2526,8 +2360,8 @@
       "official_source_url": "https://www.academictransfer.com/en/jobs/366590/phd-candidate-to-develop-a-4-year-phd-project-on-the-topic-who-holds-the-power-publicprivate-partnerships-in-the-age-of-ai/",
       "application_url": "https://www.academictransfer.com/en/jobs/366590/phd-candidate-to-develop-a-4-year-phd-project-on-the-topic-who-holds-the-power-publicprivate-partnerships-in-the-age-of-ai/apply/",
       "source_name": "academictransfer",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -2556,8 +2390,8 @@
       "official_source_url": "https://www.academictransfer.com/en/jobs/366823/phd-student-programmable-optomechanical-networks-as-microscopic-machines/",
       "application_url": "https://www.academictransfer.com/en/jobs/366823/phd-student-programmable-optomechanical-networks-as-microscopic-machines/apply/",
       "source_name": "academictransfer",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -2588,8 +2422,8 @@
       "official_source_url": "https://www.academictransfer.com/en/jobs/366632/phd-position-in-event-based-optical-flow-and-egomotion-estimation-for-robot-navigation/",
       "application_url": "https://www.academictransfer.com/en/jobs/366632/phd-position-in-event-based-optical-flow-and-egomotion-estimation-for-robot-navigation/apply/",
       "source_name": "academictransfer",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -2620,8 +2454,8 @@
       "official_source_url": "https://www.academictransfer.com/en/jobs/365986/postdoc-in-artificial-intelligence-assisted-molecular-simulations/",
       "application_url": "https://www.academictransfer.com/en/jobs/365986/postdoc-in-artificial-intelligence-assisted-molecular-simulations/apply/",
       "source_name": "academictransfer",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -2656,8 +2490,8 @@
       "official_source_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10243",
       "application_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10243/postuler",
       "source_name": "inria",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -2690,8 +2524,8 @@
       "official_source_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10267",
       "application_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10267/postuler",
       "source_name": "inria",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -2724,8 +2558,8 @@
       "official_source_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10766",
       "application_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10766/postuler",
       "source_name": "inria",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -2756,8 +2590,8 @@
       "official_source_url": "https://www.academictransfer.com/en/jobs/365626/phd-ai-for-early-detection-of-cardiometabolic-diseases-using-oral-health-data/",
       "application_url": "https://www.academictransfer.com/en/jobs/365626/phd-ai-for-early-detection-of-cardiometabolic-diseases-using-oral-health-data/apply/",
       "source_name": "academictransfer",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -2791,8 +2625,8 @@
       "official_source_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10546",
       "application_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10546/postuler",
       "source_name": "inria",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -2826,8 +2660,8 @@
       "official_source_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10501",
       "application_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10501/postuler",
       "source_name": "inria",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {
@@ -2860,8 +2694,8 @@
       "official_source_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10635",
       "application_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10635/postuler",
       "source_name": "inria",
-      "date_first_discovered": "2026-12-30",
-      "date_last_checked": "2026-12-30",
+      "date_first_discovered": "2026-12-31",
+      "date_last_checked": "2026-12-31",
       "verification_status": "automatically_validated"
     },
     {

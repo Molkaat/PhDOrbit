@@ -32,9 +32,9 @@ the institution before applying.
 ## Project status
 
 <!-- BEGIN GENERATED STATUS -->
-**Active opportunities:** 87  
+**Active opportunities:** 82  
 **Current coverage:** 2 countries (France, Netherlands); target scope: Europe  
-**Latest successful vacancy-page check:** 2026-12-30
+**Latest successful vacancy-page check:** 2026-12-31
 <!-- END GENERATED STATUS -->
 
 ## Engineering
@@ -86,15 +86,10 @@ Incomplete or uncertain candidates remain staged for a later retry.
 <!-- BEGIN GENERATED OPPORTUNITIES -->
 | Institution | Country | Position | Funding | Deadline | Apply |
 | --- | --- | --- | --- | --- | --- |
-| Inria | France | PhD Position F/M SynthUS: differentiable domain randomisation for robust ultrasound foundation models | €2,300/mo gross | 2026-12-30 | [Apply](https://jobs.inria.fr/public/classic/en/offres/2026-10755/postuler) |
-| Inria | France | Post-Doctorant F/H Cryptanalyse quantique de réseaux euclidiens | €2,927 gross | 2026-12-30 | [Apply](https://jobs.inria.fr/public/classic/en/offres/2026-10773/postuler) |
 | Inria | France | PhD Position F/M Making Caches Predictable: Bounded Lifetime Monitoring and Management for Real-Time Systems | €2,300/mo gross | 2026-12-31 | [Apply](https://jobs.inria.fr/public/classic/en/offres/2026-10584/postuler) |
 | Inria | France | PhD Position F/M Mean-field modeling of coupled single-cell–population dynamics with intercellular communication | €2,300/mo gross | 2026-12-31 | [Apply](https://jobs.inria.fr/public/classic/en/offres/2026-10682/postuler) |
 | Inria | France | PhD Position F/M Multi-Level Multi-Objective Design Space Exploration for Chiplet-Based Systems | €2,300/mo gross | 2026-12-31 | [Apply](https://jobs.inria.fr/public/classic/en/offres/2026-10585/postuler) |
-| University of Twente (UT) | Netherlands | PhD position: Ultra-high-current power supplies for AI processors in satellites | €3,204–4,051/mo | 2026-12-31 | [Apply](https://www.academictransfer.com/en/jobs/365679/phd-position-ultra-high-current-power-supplies-for-ai-processors-in-satellites/apply/) |
-| University of Twente (UT) | Netherlands | PhD position: Smart latching current limiters with AI-based anomaly detection for spacecraft | €3,204–4,051/mo | 2026-12-31 | [Apply](https://www.academictransfer.com/en/jobs/365680/phd-position-smart-latching-current-limiters-with-ai-based-anomaly-detection-for-spacecraft/apply/) |
 | Delft University of Technology (TU Delft) | Netherlands | PhD Positions Wireless Comms, Computer Networks, Satellite Systems and Cybersecurity | €3,204–4,051/mo | 2026-12-31 | [Apply](https://www.academictransfer.com/en/jobs/365796/phd-positions-wireless-comms-computer-networks-satellite-systems-and-cybersecurity/apply/) |
-| University of Twente (UT) | Netherlands | PhD position AI-driven RAN management schemes for resilient & sustainable 6G | €3,204–4,051/mo | 2026-12-31 | [Apply](https://www.academictransfer.com/en/jobs/365915/phd-position-ai-driven-ran-management-schemes-for-resilient-sustainable-6g/apply/) |
 | Inria | France | Post-Doctoral Research Visit F/M Characterization of motion anomalies in videos: Application to the detection of AI-generated videos | €2,788/mo gross | 2026-12-31 | [Apply](https://jobs.inria.fr/public/classic/en/offres/2026-10370/postuler) |
 | Inria | France | Post-Doctoral Research Visit F/M Learning crowd dynamics from real-world data | €2,788/mo gross | 2026-12-31 | [Apply](https://jobs.inria.fr/public/classic/en/offres/2026-10560/postuler) |
 | Inria | France | Post-Doctoral Research Visit F/M Crowd dynamics data acquisition and processing for large-scale dataset construction | €2,788/mo gross | 2026-12-31 | [Apply](https://jobs.inria.fr/public/classic/en/offres/2026-10559/postuler) |
