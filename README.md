@@ -32,9 +32,9 @@ the institution before applying.
 ## Project status
 
 <!-- BEGIN GENERATED STATUS -->
-**Active opportunities:** 82  
+**Active opportunities:** 68  
 **Current coverage:** 2 countries (France, Netherlands); target scope: Europe  
-**Latest successful vacancy-page check:** 2026-12-31
+**Latest successful vacancy-page check:** 2027-01-01
 <!-- END GENERATED STATUS -->
 
 ## Engineering
@@ -86,20 +86,6 @@ Incomplete or uncertain candidates remain staged for a later retry.
 <!-- BEGIN GENERATED OPPORTUNITIES -->
 | Institution | Country | Position | Funding | Deadline | Apply |
 | --- | --- | --- | --- | --- | --- |
-| Inria | France | PhD Position F/M Making Caches Predictable: Bounded Lifetime Monitoring and Management for Real-Time Systems | €2,300/mo gross | 2026-12-31 | [Apply](https://jobs.inria.fr/public/classic/en/offres/2026-10584/postuler) |
-| Inria | France | PhD Position F/M Mean-field modeling of coupled single-cell–population dynamics with intercellular communication | €2,300/mo gross | 2026-12-31 | [Apply](https://jobs.inria.fr/public/classic/en/offres/2026-10682/postuler) |
-| Inria | France | PhD Position F/M Multi-Level Multi-Objective Design Space Exploration for Chiplet-Based Systems | €2,300/mo gross | 2026-12-31 | [Apply](https://jobs.inria.fr/public/classic/en/offres/2026-10585/postuler) |
-| Delft University of Technology (TU Delft) | Netherlands | PhD Positions Wireless Comms, Computer Networks, Satellite Systems and Cybersecurity | €3,204–4,051/mo | 2026-12-31 | [Apply](https://www.academictransfer.com/en/jobs/365796/phd-positions-wireless-comms-computer-networks-satellite-systems-and-cybersecurity/apply/) |
-| Inria | France | Post-Doctoral Research Visit F/M Characterization of motion anomalies in videos: Application to the detection of AI-generated videos | €2,788/mo gross | 2026-12-31 | [Apply](https://jobs.inria.fr/public/classic/en/offres/2026-10370/postuler) |
-| Inria | France | Post-Doctoral Research Visit F/M Learning crowd dynamics from real-world data | €2,788/mo gross | 2026-12-31 | [Apply](https://jobs.inria.fr/public/classic/en/offres/2026-10560/postuler) |
-| Inria | France | Post-Doctoral Research Visit F/M Crowd dynamics data acquisition and processing for large-scale dataset construction | €2,788/mo gross | 2026-12-31 | [Apply](https://jobs.inria.fr/public/classic/en/offres/2026-10559/postuler) |
-| Inria | France | Post-Doctoral Research Visit F/M Model placement in inference delivery networks | €2,788/mo gross | 2026-12-31 | [Apply](https://jobs.inria.fr/public/classic/en/offres/2025-08759/postuler) |
-| Inria | France | Post-Doctoral Research Visit F/M Euro-3C : data management across computing continuum | €2,927/mo | 2026-12-31 | [Apply](https://jobs.inria.fr/public/classic/en/offres/2026-10672/postuler) |
-| Inria | France | Post-Doctoral Research Visit F/M Safe Planning for Markov Decision Processes via Shielding | €2,927/mo gross | 2026-12-31 | [Apply](https://jobs.inria.fr/public/classic/en/offres/2026-10718/postuler) |
-| Inria | France | Post-Doctorant F/H • Ce que les plateformes montrent, ce que les gens lisent : l'exposition à l'information des utilisateurs français | €2,927/mo gross | 2026-12-31 | [Apply](https://jobs.inria.fr/public/classic/en/offres/2026-10825/postuler) |
-| Inria | France | Post-Doctorant F/H Audit des risques du ciblage algorithmique, de la publicité aux chatbots IA | €2,927/mo gross | 2026-12-31 | [Apply](https://jobs.inria.fr/public/classic/en/offres/2026-10826/postuler) |
-| Tilburg University | Netherlands | Postdoctoral Researcher in AI for Understanding Visual Narratives | €3,546–4,728/mo | 2026-12-31 | [Apply](https://www.academictransfer.com/en/jobs/365224/postdoctoral-researcher-in-ai-for-understanding-visual-narratives/apply/) |
-| University of Amsterdam (UvA) | Netherlands | Postdoctoral researcher in mechanistic interpretability for geometric deep learning | €3,706–5,760/mo | 2026-12-31 | [Apply](https://www.academictransfer.com/en/jobs/366275/postdoctoral-researcher-in-mechanistic-interpretability-for-geometric-deep-learning/apply/) |
 | Eindhoven University of Technology (TU/e) | Netherlands | PhD in Fast Controlled Photonic Integrated Switches for High Performance Artificial Intelligence Compute Clusters | €3,204–4,051/mo | 2027-01-03 | [Apply](https://www.academictransfer.com/en/jobs/363735/phd-in-fast-controlled-photonic-integrated-switches-for-high-performance-artificial-intelligence-compute-clusters/apply/) |
 | Eindhoven University of Technology (TU/e) | Netherlands | PhD In Next-Generation Mechanistic/AI (hybrid) Modeling for Coronary Artery Disease | €3,204–4,051/mo | 2027-01-03 | [Apply](https://www.academictransfer.com/en/jobs/366281/phd-in-next-generation-mechanisticai-hybrid-modeling-for-coronary-artery-disease/apply/) |
 | Eindhoven University of Technology (TU/e) | Netherlands | PhD In AI-Driven Decision Support for Cardiac Surgery | €3,204–4,051/mo | 2027-01-03 | [Apply](https://www.academictransfer.com/en/jobs/366294/phd-in-ai-driven-decision-support-for-cardiac-surgery/apply/) |
