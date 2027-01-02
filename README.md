@@ -34,7 +34,7 @@ the institution before applying.
 <!-- BEGIN GENERATED STATUS -->
 **Active opportunities:** 68  
 **Current coverage:** 2 countries (France, Netherlands); target scope: Europe  
-**Latest successful vacancy-page check:** 2027-01-01
+**Latest successful vacancy-page check:** 2027-01-02
 <!-- END GENERATED STATUS -->
 
 ## Engineering
